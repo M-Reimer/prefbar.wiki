@@ -120,53 +120,39 @@ Categories: <b>Privacy</b>
 Last change: <b>2013-07-18</b>
 
 
- <div class="btnframe" id="onlinecheckbox">
-  <h2>
-   Online Checkbox 1.1.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
-This is the same as "File -> Work Offline" and the same as the "plug icon" on the lower right in the SeaMonkey window. As SeaMonkey has this one built in, it's mostly for Firefox, which doesn't have it. But if a SeaMonkey user wants to use this one: It will work there, too.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/onlinecheckbox.btn" download>Download</a>
-   Downloads: 2707
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2012-02-27</b>
-  </div>
- </div>
+## Online Checkbox
+Version 1.1.1<br/>
+by <b>Manuel Reimer</b>
 
- <div class="btnframe" id="localeswitch">
-  <h2>
-   Locale Switch Menulist 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Norah Marinkovic</b>
-  </div>
-      <p>
-      This menulist allows to switch the browser <b>GUI language</b> easily and so is especially interesting for everyone, who develops an addon, which is translated to more than one language. It also allows to switch to locales, you don't have a language pack installed into your browser!
-      </p>
-      <p>
-      To activate the new locale, you have three options:
-      </p>
+This is the same as "File -> Work Offline" and the same as the "plug icon" on the lower right in the SeaMonkey window. As SeaMonkey has this one built in, it's mostly for Firefox, which doesn't have it. But if a SeaMonkey user wants to use this one: It will work there, too.
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/onlinecheckbox.btn" download>Download</a>
+Downloads: 2707
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2012-02-27</b>
+
+
+## Locale Switch Menulist
+Version 1.0<br/>
+by <b>Norah Marinkovic</b>
+
+This menulist allows to switch the browser <b>GUI language</b> easily and so is especially interesting for everyone, who develops an addon, which is translated to more than one language. It also allows to switch to locales, you don't have a language pack installed into your browser!
+
+To activate the new locale, you have three options:
+
       <ul>
         <li>The next window, you open after changing the locale, uses the locale, you selected.</li>
         <li>You may use the "Reload Browser" button of the <a href="http://prefbar.tuxfamily.org/buttons.html#addondeveloper">Addon Developer Buttons</a> button set, to reload the current browser window with the new locale setting applied.</li>
         <li>The <a href="http://prefbar.tuxfamily.org/buttons.html#restartbrowser">Restart browser button</a> can be used to quickly restart the full browser with the locale, you selected in the menulist</li>
       </ul>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/localeswitch.btn" download>Download</a>
-   Downloads: 1006
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2012-02-18</b>
-  </div>
- </div>
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/localeswitch.btn" download>Download</a>
+Downloads: 1006
+
+Categories: <b>Development</b>
+Last change: <b>2012-02-18</b>
+
 
  <div class="btnframe" id="addondeveloper">
   <h2>
