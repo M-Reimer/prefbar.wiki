@@ -154,15 +154,12 @@ Categories: <b>Development</b>
 Last change: <b>2012-02-18</b>
 
 
- <div class="btnframe" id="addondeveloper">
-  <h2>
-   Addon Developer Buttons 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Norah Marinkovic</b>
-  </div>
+## Addon Developer Buttons
+Version 2.0<br/>
+by <b>Norah Marinkovic</b>
+
 This button set contains 8 buttons, useful for Addon developers
+
 <ul>
  <li><b>Chrome Errors</b> checkbox: Allows to enable the display of chrome javascript errors in error console (and also enables the error console on newer Firefox releases, if checked).</li>
  <li><b>Extension Install Log</b> checkbox: Toggles verbose logging of extension install/update problems to the Error Console (see "Chrome Errors checkbox").</li>
@@ -174,266 +171,186 @@ This button set contains 8 buttons, useful for Addon developers
  <li><b>Enable dump()</b> checkbox: Allows to enable debug error messages, displayed via the "dump()" command</li>
  <li><b>Reload Window</b> button: Reloads current browser window, and all overlays, without needing to restart browser!</li>
 </ul>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/addondeveloper.btn" download>Download</a>
-   Downloads: 1263
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2012-01-26</b>
-  </div>
- </div>
 
- <div class="btnframe" id="tabfocuscheckbox">
-  <h2>
-   Tab Focus Checkbox 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/addondeveloper.btn" download>Download</a>
+Downloads: 1263
+
+Categories: <b>Development</b>
+Last change: <b>2012-01-26</b>
+
+
+## Tab Focus Checkbox
+Version 1.0<br/>
+by <b>David E. Ross</b>
+
 This checkbox toggles if new tabs should be loaded in foreground or background. If the checkbox is checked, new tabs are focused automatically.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabfocuscheckbox.btn" download>Download</a>
-   Downloads: 911
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2011-12-08</b>
-  </div>
- </div>
 
- <div class="btnframe" id="deldomaincookies">
-  <h2>
-   Clear Domain Cookies 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Thorsten Harders</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabfocuscheckbox.btn" download>Download</a>
+Downloads: 911
+
+Categories: <b>Usability</b>
+Last change: <b>2011-12-08</b>
+
+
+## Clear Domain Cookies
+Version 1.0<br/>
+by <b>Thorsten Harders</b>
+
 This button clears all cookies belonging to the domain of the currently active browser tab.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/deldomaincookies.btn" download>Download</a>
-   Downloads: 2118
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development, Usability</b>
-   Last change: <b>2011-11-30</b>
-  </div>
- </div>
 
- <div class="btnframe" id="expirehistory">
-  <h2>
-   Expire History Button 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/deldomaincookies.btn" download>Download</a>
+Downloads: 2118
+
+Categories: <b>Development, Usability</b>
+Last change: <b>2011-11-30</b>
+
+
+## Expire History Button
+Version 1.0<br/>
+by <b>David E. Ross</b>
+
 This button allows the user to expire and delete entries from the browser history older than a specified number of days. The number of days is input in a popup dialogue, which already contains the default of 30 days. This is a work-around for <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=660646">bug 660646</a>.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/expirehistory.btn" download>Download</a>
-   Downloads: 1095
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability, Privacy</b>
-   Last change: <b>2011-10-16</b>
-  </div>
- </div>
 
- <div class="btnframe" id="permissionsmenu">
-  <h2>
-   Permissions Menu 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/expirehistory.btn" download>Download</a>
+Downloads: 1095
+
+Categories: <b>Usability, Privacy</b>
+Last change: <b>2011-10-16</b>
+
+
+## Permissions Menu
+Version 1.0<br/>
+by <b>Manuel Reimer</b>
+
 This Menulist contains entries to open the permissions dialog for the following items: Popups, Images, Installation and Cookies <br/>
 This one primarily targets SeaMonkey, which no longer has a built-in way to call those dialogs (since SeaMonkey only has the "Permissions manager" to manage those permissions). As I think the old way, to manage permissions, still has some advantages over the "Permissions manager", I thought it is a good way to restore it.
 Nontheless, this button should also work for Firefox users who want "quick access" to those page permissions dialogs.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/permissionsmenu.btn" download>Download</a>
-   Downloads: 1348
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability, Privacy</b>
-   Last change: <b>2011-10-16</b>
-  </div>
- </div>
 
- <div class="btnframe" id="serverinfo">
-  <h2>
-   Server Info Button 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/permissionsmenu.btn" download>Download</a>
+Downloads: 1348
+
+Categories: <b>Usability, Privacy</b>
+Last change: <b>2011-10-16</b>
+
+
+## Server Info Button
+Version 2.0<br/>
+by <b>Manuel Reimer</b>
+
 Have you ever be interested in what software is running on the server, hosting the page, you are currently viewing? Then you need this button! On most servers it at least is able to fetch the name of the server software (Apache, ...) and the name of the operating system (Unix, Linux, ...). Many servers will even tell you which PHP version, MySQL version, ... they are running.<br/><b>PrefBar 6.0.1 required to import this button!</b>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/serverinfo.btn" download>Download</a>
-   Downloads: 3512
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development, Miscellaneous</b>
-   Last change: <b>2011-08-07</b>
-  </div>
- </div>
 
- <div class="btnframe" id="pdfreader">
-  <h2>
-   PDF Reader checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Alexander Brück</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/serverinfo.btn" download>Download</a>
+Downloads: 3512
+
+Categories: <b>Development, Miscellaneous</b>
+Last change: <b>2011-08-07</b>
+
+
+## PDF Reader checkbox
+Version 1.0.1<br/>
+by <b>Alexander Brück</b>
+
 This checkbox allows to switch on/off the Foxit Reader and Adobe Acrobat Reader PDF plugins.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/pdfreader.btn" download>Download</a>
-   Downloads: 1447
-  </div>
-  <div class="btninfo">
-   Categories: <b>Plugin-toggle</b>
-   Last change: <b>2010-12-10</b>
-  </div>
- </div>
 
- <div class="btnframe" id="silverlight">
-  <h2>
-   Silverlight checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Alexander Brück</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/pdfreader.btn" download>Download</a>
+Downloads: 1447
+
+Categories: <b>Plugin-toggle</b>
+Last change: <b>2010-12-10</b>
+
+
+## Silverlight checkbox
+Version 1.0.1<br/>
+by <b>Alexander Brück</b>
+
 This checkbox allows to switch on/off the Microsoft Silverlight plugin.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/silverlight.btn" download>Download</a>
-   Downloads: 1416
-  </div>
-  <div class="btninfo">
-   Categories: <b>Plugin-toggle</b>
-   Last change: <b>2010-12-10</b>
-  </div>
- </div>
 
- <div class="btnframe" id="userstylecheckbox">
-  <h2>
-   User Style Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/silverlight.btn" download>Download</a>
+Downloads: 1416
+
+Categories: <b>Plugin-toggle</b>
+Last change: <b>2010-12-10</b>
+
+
+## User Style Checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This checkbox <b>replaces</b> the mozilla-builtin support of a <a href="http://www.mozilla.org/unix/customizing.html#userContent">userContent.css</a> file. The CSS file has to be named "userstyle.css" and has to be placed in the same directory, you would place a userContent.css file to. If you already have a userContent.css file, you may just rename it.<br/>
 This checkbox resolves two big issuses of the official user stylesheet support. At first you may enable/disable your CSS file without restarting your browser and at second, as checking the checkbox causes a reread of the CSS file, even modifications can be applied directly, without having to restart the browser, by just unchecking and rechecking the box.<br/>
 As an additional feature, you may open the file into your preferred editor by shift+clicking on the box. If doing this for the first time, you'll get instructions on how to enable this.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/userstylecheckbox.btn" download>Download</a>
-   Downloads: 1429
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability, Development</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="killothertabs">
-  <h2>
-   Kill other tabs button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/userstylecheckbox.btn" download>Download</a>
+Downloads: 1429
+
+Categories: <b>Usability, Development</b>
+Last change: <b>2010-12-05</b>
+
+
+## Kill other tabs button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This button closes all but the current tab.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/killothertabs.btn" download>Download</a>
-   Downloads: 1538
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="minimumfontsize">
-  <h2>
-   Minimum font size checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/killothertabs.btn" download>Download</a>
+Downloads: 1538
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Minimum font size checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This checkbox toggles between a set "minimal font size" (do this in your browser configuration) and "normal font size".
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/minimumfontsize.btn" download>Download</a>
-   Downloads: 1082
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="openaddonmanager">
-  <h2>
-   Open addon manager button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/minimumfontsize.btn" download>Download</a>
+Downloads: 1082
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Open addon manager button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 Does what it says: Opens addon manager.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/openaddonmanager.btn" download>Download</a>
-   Downloads: 1665
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="reloaddomaintabs">
-  <h2>
-   Reload domain tabs button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/openaddonmanager.btn" download>Download</a>
+Downloads: 1665
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Reload domain tabs button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 Reloads the current tab and all other tabs in the current window, which show a page from the same domain as the current tab.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/reloaddomaintabs.btn" download>Download</a>
-   Downloads: 972
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="restartbrowser">
-  <h2>
-   Restart browser button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/reloaddomaintabs.btn" download>Download</a>
+Downloads: 972
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Restart browser button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 Triggers a browser restart including session restore.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/restartbrowser.btn" download>Download</a>
-   Downloads: 2546
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/restartbrowser.btn" download>Download</a>
+Downloads: 2546
+
+Categories: <b>Development</b>
+Last change: <b>2010-12-05</b>
+
 
  <div class="btnframe" id="printmenu">
   <h2>
