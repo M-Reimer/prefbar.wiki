@@ -1,188 +1,124 @@
-<p>
-  On this page, you'll find some buttons, which are not part of PrefBar.
-</p>
-<p>
-  This list is only kept as an archive. PrefBar's functionality has been replaced by a <a href="https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/">list of PrefBar replacement Addons</a>.
-</p>
+On this page, you'll find some buttons, which are not part of PrefBar.
+
+This list is only kept as an archive. PrefBar's functionality has been replaced by a [list of PrefBar replacement Addons](https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/).
 
 
- <div class="btnframe" id="gfxxrender">
-  <h2>
-   GFX Xrender checkbox 1.0
-  </h2>
-  <div class="btnauthor">
-   by <b>Jan Herold </b>
-  </div>
-<p>
+##  GFX Xrender checkbox
+Version 1.0<br/>
+by <b>Jan Herold </b>
+
 Disabling the GFX rendering solves some problems of displaying text as bars instead of letters at Linux systems.
-</p>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/gfxxrender.btn" download>Download</a>
-   Downloads: 782
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2015-06-27</b>
-  </div>
- </div>
 
- <div class="btnframe" id="fullpagezoom">
-  <h2>
-   Full page zoom checkbox 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Martin Freitag</b> Contributors: <b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/gfxxrender.btn" download>Download</a>
+Downloads: 782
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2015-06-27</b>
+
+
+## Full page zoom checkbox
+Version 2.0<br/>
+by <b>Martin Freitag</b> Contributors: <b>Manuel Reimer</b>
+
 This checkbox allows to toggle zoom modes. Default in latest browsers is to zoom text and pictures. Uncheck this checkbox to just zoom text and keep pictures in their original size.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/fullpagezoom.btn" download>Download</a>
-   Downloads: 1905
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2014-01-12</b>
-  </div>
- </div>
 
- <div class="btnframe" id="togglecontextmenu">
-  <h2>
-   Toggle Context Menu Checkbox 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Jan Herold</b>
-  </div>
-<p>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/fullpagezoom.btn" download>Download</a>
+Downloads: 1905
+
+Categories: <b>Usability</b>
+Last change: <b>2014-01-12</b>
+
+
+## Toggle Context Menu Checkbox
+Version 1.0<br/>
+by <b>Jan Herold</b>
+
 This checkbox enables or disables a site specific context menu.
-</p>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglecontextmenu.btn" download>Download</a>
-   Downloads: 976
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2013-09-12</b>
-  </div>
- </div>
 
- <div class="btnframe" id="blockautorefresh">
-  <h2>
-   Block Auto Refresh Checkbox 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Jan Herold</b>
-  </div>
-<p>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglecontextmenu.btn" download>Download</a>
+Downloads: 976
+
+Categories: <b>Usability</b>
+Last change: <b>2013-09-12</b>
+
+
+## Block Auto Refresh Checkbox
+Version 1.0<br/>
+by <b>Jan Herold</b>
+
 This checkbox toggles the automatical refresh or forwarding for pages.
-</p>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/blockautorefresh.btn" download>Download</a>
-   Downloads: 1357
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2013-09-12</b>
-  </div>
- </div>
 
- <div class="btnframe" id="cookiebehaviormenulist">
-  <h2>
-   Cookie Behavior Menulist 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/blockautorefresh.btn" download>Download</a>
+Downloads: 1357
+
+Categories: <b>Usability</b>
+Last change: <b>2013-09-12</b>
+
+
+## Cookie Behavior Menulist
+Version 2.0<br/>
+by <b>David E. Ross</b>
+
 This menulist allows to have more control on how cookies are handled. It allows to switch between the following values: No cookies, All cookies, Cookies from originating domain, and Cookies from originating domain + existing 3rd-party cookies.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/cookiebehaviormenulist.btn" download>Download</a>
-   Downloads: 2433
-  </div>
-  <div class="btninfo">
-   Categories: <b>Privacy</b>
-   Last change: <b>2013-08-11</b>
-  </div>
- </div>
 
- <div class="btnframe" id="togglepdfjs">
-  <h2>
-   PDF JS checkbox 1.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Jens Müller</b>
-  </div>
-<p>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/cookiebehaviormenulist.btn" download>Download</a>
+Downloads: 2433
+
+Categories: <b>Privacy</b>
+Last change: <b>2013-08-11</b>
+
+
+## PDF JS checkbox
+Version 1.0<br/>
+by <b>Jens Müller</b>
+
 This checkbox makes it easy to enable or disable the javascript-based PDF reader, which is included with current Firefox releases.
-</p>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglepdfjs.btn" download>Download</a>
-   Downloads: 975
-  </div>
-  <div class="btninfo">
-   Categories: <b></b>
-   Last change: <b>2013-07-22</b>
-  </div>
- </div>
 
- <div class="btnframe" id="ebaynegs">
-  <h2>
-   eBayNegs Button 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglepdfjs.btn" download>Download</a>
+Downloads: 975
+
+Categories: <b></b>
+Last change: <b>2013-07-22</b>
+
+
+## eBayNegs Button
+Version 2.0<br/>
+by <b>Manuel Reimer</b>
+
 If you want to decide, if a eBay member is trustworthy, then the best way to do this is to have a look at the neutral and negative feedbacks. This button grabs the eBay nickname from your currently viewed member page or article page and forwards it automatically to the "negative/neutral feedback search engine" of <a href="http://www.toolhaus.org/">http://www.toolhaus.org/</a>.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/ebaynegs.btn" download>Download</a>
-   Downloads: 1558
-  </div>
-  <div class="btninfo">
-   Categories: <b>Site-specific</b>
-   Last change: <b>2013-07-22</b>
-  </div>
- </div>
 
- <div class="btnframe" id="clonetab">
-  <h2>
-   Clone Tab Button 1.2
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/ebaynegs.btn" download>Download</a>
+Downloads: 1558
+
+Categories: <b>Site-specific</b>
+Last change: <b>2013-07-22</b>
+
+
+## Clone Tab Button
+Version 1.2<br/>
+by <b>Manuel Reimer</b>
+
 This button will create a clone of the currently viewed tab, including its back/forward history.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/clonetab.btn" download>Download</a>
-   Downloads: 4271
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2013-07-18</b>
-  </div>
- </div>
 
- <div class="btnframe" id="cleardlmgr">
-  <h2>
-   Clear Download Manager Button 2.0
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/clonetab.btn" download>Download</a>
+Downloads: 4271
+
+Categories: <b>Usability</b>
+Last change: <b>2013-07-18</b>
+
+
+## Clear Download Manager Button
+Version 2.0<br/>
+by <b>Manuel Reimer</b>
+
 This button clears all finished downloads in your download manager. Note that version 2.0 just uses the PrefBar builtin function "prefbarClearDownloads", which is part of the builtin "Clear All" button.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/cleardlmgr.btn" download>Download</a>
-   Downloads: 1944
-  </div>
-  <div class="btninfo">
-   Categories: <b>Privacy</b>
-   Last change: <b>2013-07-18</b>
-  </div>
- </div>
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/cleardlmgr.btn" download>Download</a>
+Downloads: 1944
+
+Categories: <b>Privacy</b>
+Last change: <b>2013-07-18</b>
+
 
  <div class="btnframe" id="onlinecheckbox">
   <h2>
