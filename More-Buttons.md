@@ -8,7 +8,7 @@
 
  <div class="btnframe" id="gfxxrender">
   <h2>
-   <a href="#gfxxrender">GFX Xrender checkbox</a> 1.0
+   GFX Xrender checkbox 1.0
   </h2>
   <div class="btnauthor">
    by <b>Jan Herold </b>
@@ -28,7 +28,7 @@ Disabling the GFX rendering solves some problems of displaying text as bars inst
 
  <div class="btnframe" id="fullpagezoom">
   <h2>
-   <a href="#fullpagezoom">Full page zoom checkbox</a> 2.0
+   Full page zoom checkbox 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -47,7 +47,7 @@ This checkbox allows to toggle zoom modes. Default in latest browsers is to zoom
 
  <div class="btnframe" id="togglecontextmenu">
   <h2>
-   <a href="#togglecontextmenu">Toggle Context Menu Checkbox</a> 1.0
+   Toggle Context Menu Checkbox 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -68,7 +68,7 @@ This checkbox enables or disables a site specific context menu.
 
  <div class="btnframe" id="blockautorefresh">
   <h2>
-   <a href="#blockautorefresh">Block Auto Refresh Checkbox</a> 1.0
+   Block Auto Refresh Checkbox 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -89,7 +89,7 @@ This checkbox toggles the automatical refresh or forwarding for pages.
 
  <div class="btnframe" id="cookiebehaviormenulist">
   <h2>
-   <a href="#cookiebehaviormenulist">Cookie Behavior Menulist</a> 2.0
+   Cookie Behavior Menulist 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -108,7 +108,7 @@ This menulist allows to have more control on how cookies are handled. It allows 
 
  <div class="btnframe" id="togglepdfjs">
   <h2>
-   <a href="#togglepdfjs">PDF JS checkbox</a> 1.0
+   PDF JS checkbox 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -129,7 +129,7 @@ This checkbox makes it easy to enable or disable the javascript-based PDF reader
 
  <div class="btnframe" id="ebaynegs">
   <h2>
-   <a href="#ebaynegs">eBayNegs Button</a> 2.0
+   eBayNegs Button 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -148,7 +148,7 @@ If you want to decide, if a eBay member is trustworthy, then the best way to do 
 
  <div class="btnframe" id="clonetab">
   <h2>
-   <a href="#clonetab">Clone Tab Button</a> 1.2
+   Clone Tab Button 1.2
   </h2>
   <div class="btnauthor">
    by
@@ -167,7 +167,7 @@ This button will create a clone of the currently viewed tab, including its back/
 
  <div class="btnframe" id="cleardlmgr">
   <h2>
-   <a href="#cleardlmgr">Clear Download Manager Button</a> 2.0
+   Clear Download Manager Button 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -186,7 +186,7 @@ This button clears all finished downloads in your download manager. Note that ve
 
  <div class="btnframe" id="onlinecheckbox">
   <h2>
-   <a href="#onlinecheckbox">Online Checkbox</a> 1.1.1
+   Online Checkbox 1.1.1
   </h2>
   <div class="btnauthor">
    by
@@ -205,7 +205,7 @@ This is the same as "File -> Work Offline" and the same as the "plug icon" on th
 
  <div class="btnframe" id="localeswitch">
   <h2>
-   <a href="#localeswitch">Locale Switch Menulist</a> 1.0
+   Locale Switch Menulist 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -234,7 +234,7 @@ This is the same as "File -> Work Offline" and the same as the "plug icon" on th
 
  <div class="btnframe" id="addondeveloper">
   <h2>
-   <a href="#addondeveloper">Addon Developer Buttons</a> 2.0
+   Addon Developer Buttons 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -264,7 +264,7 @@ This button set contains 8 buttons, useful for Addon developers
 
  <div class="btnframe" id="tabfocuscheckbox">
   <h2>
-   <a href="#tabfocuscheckbox">Tab Focus Checkbox</a> 1.0
+   Tab Focus Checkbox 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -283,7 +283,7 @@ This checkbox toggles if new tabs should be loaded in foreground or background. 
 
  <div class="btnframe" id="deldomaincookies">
   <h2>
-   <a href="#deldomaincookies">Clear Domain Cookies</a> 1.0
+   Clear Domain Cookies 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -302,7 +302,7 @@ This button clears all cookies belonging to the domain of the currently active b
 
  <div class="btnframe" id="expirehistory">
   <h2>
-   <a href="#expirehistory">Expire History Button</a> 1.0
+   Expire History Button 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -321,7 +321,7 @@ This button allows the user to expire and delete entries from the browser histor
 
  <div class="btnframe" id="permissionsmenu">
   <h2>
-   <a href="#permissionsmenu">Permissions Menu</a> 1.0
+   Permissions Menu 1.0
   </h2>
   <div class="btnauthor">
    by
@@ -342,7 +342,7 @@ Nontheless, this button should also work for Firefox users who want "quick acces
 
  <div class="btnframe" id="serverinfo">
   <h2>
-   <a href="#serverinfo">Server Info Button</a> 2.0
+   Server Info Button 2.0
   </h2>
   <div class="btnauthor">
    by
@@ -361,7 +361,7 @@ Have you ever be interested in what software is running on the server, hosting t
 
  <div class="btnframe" id="pdfreader">
   <h2>
-   <a href="#pdfreader">PDF Reader checkbox</a> 1.0.1
+   PDF Reader checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -380,7 +380,7 @@ This checkbox allows to switch on/off the Foxit Reader and Adobe Acrobat Reader 
 
  <div class="btnframe" id="silverlight">
   <h2>
-   <a href="#silverlight">Silverlight checkbox</a> 1.0.1
+   Silverlight checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -399,7 +399,7 @@ This checkbox allows to switch on/off the Microsoft Silverlight plugin.
 
  <div class="btnframe" id="userstylecheckbox">
   <h2>
-   <a href="#userstylecheckbox">User Style Checkbox</a> 1.0.1
+   User Style Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -420,7 +420,7 @@ As an additional feature, you may open the file into your preferred editor by sh
 
  <div class="btnframe" id="killothertabs">
   <h2>
-   <a href="#killothertabs">Kill other tabs button</a> 1.0.1
+   Kill other tabs button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -439,7 +439,7 @@ This button closes all but the current tab.
 
  <div class="btnframe" id="minimumfontsize">
   <h2>
-   <a href="#minimumfontsize">Minimum font size checkbox</a> 1.0.1
+   Minimum font size checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -458,7 +458,7 @@ This checkbox toggles between a set "minimal font size" (do this in your browser
 
  <div class="btnframe" id="openaddonmanager">
   <h2>
-   <a href="#openaddonmanager">Open addon manager button</a> 1.0.1
+   Open addon manager button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -477,7 +477,7 @@ Does what it says: Opens addon manager.
 
  <div class="btnframe" id="reloaddomaintabs">
   <h2>
-   <a href="#reloaddomaintabs">Reload domain tabs button</a> 1.0.1
+   Reload domain tabs button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -496,7 +496,7 @@ Reloads the current tab and all other tabs in the current window, which show a p
 
  <div class="btnframe" id="restartbrowser">
   <h2>
-   <a href="#restartbrowser">Restart browser button</a> 1.0.1
+   Restart browser button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -515,7 +515,7 @@ Triggers a browser restart including session restore.
 
  <div class="btnframe" id="printmenu">
   <h2>
-   <a href="#printmenu">Print Menu</a> 1.1.1
+   Print Menu 1.1.1
   </h2>
   <div class="btnauthor">
    by
@@ -536,7 +536,7 @@ As PrefBar may also be displayed on popup windows, this makes it possible to pri
 
  <div class="btnframe" id="mgbookmarks">
   <h2>
-   <a href="#mgbookmarks">Bookmarkmanager Button</a> 1.2.1
+   Bookmarkmanager Button 1.2.1
   </h2>
   <div class="btnauthor">
    by
@@ -555,7 +555,7 @@ Launches Bookmark Manager.
 
  <div class="btnframe" id="geolocation">
   <h2>
-   <a href="#geolocation">Geolocation Checkbox</a> 1.0.1
+   Geolocation Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -574,7 +574,7 @@ This checkbox allows to enable/disable the <a href="http://www.mozilla.com/en-US
 
  <div class="btnframe" id="infolist">
   <h2>
-   <a href="#infolist">InfoList Button</a> 2.0.1
+   InfoList Button 2.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -593,7 +593,7 @@ This button prints out a list of all installed extensions, ready for you to copy
 
  <div class="btnframe" id="refererspoof">
   <h2>
-   <a href="#refererspoof">Referer Spoof Menulist</a> 3.0.1
+   Referer Spoof Menulist 3.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -612,7 +612,7 @@ This menulist allows to spoof the Referer, sent to pages, you visit, to any valu
 
  <div class="btnframe" id="pagetoimage">
   <h2>
-   <a href="#pagetoimage">Page2Image Button</a> 1.0.1
+   Page2Image Button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -631,7 +631,7 @@ This one will save the whole page, you are currently viewing, to one big image f
 
  <div class="btnframe" id="newwindows">
   <h2>
-   <a href="#newwindows">New Windows Checkbox</a> 1.0.1
+   New Windows Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -652,7 +652,7 @@ This one will save the whole page, you are currently viewing, to one big image f
 
  <div class="btnframe" id="validate">
   <h2>
-   <a href="#validate">Validate Buttons</a> 1.1.1
+   Validate Buttons 1.1.1
   </h2>
   <div class="btnauthor">
    by
@@ -671,7 +671,7 @@ This button file contains one button to validate HTML and one to validate CSS us
 
  <div class="btnframe" id="unpopup">
   <h2>
-   <a href="#unpopup">UnPopup Button</a> 1.0.1
+   UnPopup Button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -690,7 +690,7 @@ This button will transfer any popup window, that gets opened, back to a "real br
 
  <div class="btnframe" id="tabmetaredirect">
   <h2>
-   <a href="#tabmetaredirect">Meta Redirect Checkbox</a> 1.0.1
+   Meta Redirect Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -709,7 +709,7 @@ This one will toggle "Meta Redirects" for the current tab.
 
  <div class="btnframe" id="killsession">
   <h2>
-   <a href="#killsession">Kill Session Button</a> 1.0.1
+   Kill Session Button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -728,7 +728,7 @@ This button may be useful for web developers or for people, who want to log out 
 
  <div class="btnframe" id="reloadpac">
   <h2>
-   <a href="#reloadpac">Reload Proxy Auto Config (PAC) Button</a> 1.0.1
+   Reload Proxy Auto Config (PAC) Button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -747,7 +747,7 @@ This button immediately reloads the proxy information, if you have configured yo
 
  <div class="btnframe" id="urlpathbuttons">
   <h2>
-   <a href="#urlpathbuttons">Url Path Buttons</a> 1.0.1
+   Url Path Buttons 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -768,7 +768,7 @@ The "/" button drops all directory levels. So <i>"http://www.example.com/path1/f
 
  <div class="btnframe" id="togglecss">
   <h2>
-   <a href="#togglecss">CSS Checkbox</a> 1.0.1
+   CSS Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -787,7 +787,7 @@ This checkbox makes it possible to toggle CSS styling for the current tab
 
  <div class="btnframe" id="fontreset">
   <h2>
-   <a href="#fontreset">Font Reset Button</a> 1.1.1
+   Font Reset Button 1.1.1
   </h2>
   <div class="btnauthor">
    by
@@ -806,7 +806,7 @@ Restores the default font size.  This is useful when you cannot remember how man
 
  <div class="btnframe" id="imagemenulist">
   <h2>
-   <a href="#imagemenulist">Image Menulist</a> 1.0.1
+   Image Menulist 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -828,7 +828,7 @@ Allows switching between the three different settings for handling images:<br/>
 
  <div class="btnframe" id="profilemgr">
   <h2>
-   <a href="#profilemgr">Profilemanager Button</a> 1.0.1
+   Profilemanager Button 1.0.1
   </h2>
   <div class="btnauthor">
    by
@@ -848,7 +848,7 @@ Launches Profile Manager (useful for switching profiles).<br/>
 
  <div class="btnframe" id="tabpreview">
   <h2>
-   <a href="#tabpreview">Tab Preview Checkbox</a> 1.0.1
+   Tab Preview Checkbox 1.0.1
   </h2>
   <div class="btnauthor">
    by
