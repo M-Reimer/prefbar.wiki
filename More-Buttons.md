@@ -352,355 +352,246 @@ Categories: <b>Development</b>
 Last change: <b>2010-12-05</b>
 
 
- <div class="btnframe" id="printmenu">
-  <h2>
-   Print Menu 1.1.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+## Print Menu
+Version 1.1.1<br/>
+by <b>Manuel Reimer</b>
+
 This is a Menu, which contains the items "Print", "Preview" and "Setup"<br/>
 As PrefBar may also be displayed on popup windows, this makes it possible to print those windows easily.<br/>
-  You may also use this as a template for your buttons, as it shows, how to abuse an extlist, to place several commands into it.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/printmenu.btn" download>Download</a>
-   Downloads: 2747
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
+You may also use this as a template for your buttons, as it shows, how to abuse an extlist, to place several commands into it.
 
- <div class="btnframe" id="mgbookmarks">
-  <h2>
-   Bookmarkmanager Button 1.2.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/printmenu.btn" download>Download</a>
+Downloads: 2747
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Bookmarkmanager Button
+Version 1.2.1<br/>
+by <b>David E. Ross</b>
+
 Launches Bookmark Manager.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/mgbookmarks.btn" download>Download</a>
-   Downloads: 2849
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="geolocation">
-  <h2>
-   Geolocation Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/mgbookmarks.btn" download>Download</a>
+Downloads: 2849
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Geolocation Checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This checkbox allows to enable/disable the <a href="http://www.mozilla.com/en-US/firefox/geolocation/">geolocation feature</a>, part of current browsers. As this is always "opt-in" in both (SeaMonkey/Firefox), this is not as critical as it sounds like, but maybe someone wants to be able to kill down the feature completely.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/geolocation.btn" download>Download</a>
-   Downloads: 2507
-  </div>
-  <div class="btninfo">
-   Categories: <b>Privacy</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="infolist">
-  <h2>
-   InfoList Button 2.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/geolocation.btn" download>Download</a>
+Downloads: 2507
+
+Categories: <b>Privacy</b>
+Last change: <b>2010-12-05</b>
+
+
+## InfoList Button
+Version 2.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This button prints out a list of all installed extensions, ready for you to copy and paste into forums or whereever you need this information.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/infolist.btn" download>Download</a>
-   Downloads: 1852
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development, Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="refererspoof">
-  <h2>
-   Referer Spoof Menulist 3.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/infolist.btn" download>Download</a>
+Downloads: 1852
+
+Categories: <b>Development, Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Referer Spoof Menulist
+Version 3.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This menulist allows to spoof the Referer, sent to pages, you visit, to any value, you want. Just create a list of the values, you need, and select as required.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/refererspoof.btn" download>Download</a>
-   Downloads: 5992
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="pagetoimage">
-  <h2>
-   Page2Image Button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/refererspoof.btn" download>Download</a>
+Downloads: 5992
+
+Categories: <b>Development</b>
+Last change: <b>2010-12-05</b>
+
+
+## Page2Image Button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This one will save the whole page, you are currently viewing, to one big image file. You have the choice to either save in PNG or JPEG format.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/pagetoimage.btn" download>Download</a>
-   Downloads: 4450
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="newwindows">
-  <h2>
-   New Windows Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
-  Everyone knows the problem. You surf the web, click on a link and it opens in a new window (or tab) and not in the window, where you currently are. Unchecking this button disables most of the ways, webmasters may use to open new windows, and so it's finally your choice, where you want to open links.
-  <br/><br/>
-  I recommend you to disable this one after you've unchecked it, to not waste space. You most probably will never want to re-check it and will only need it again, if some other extension, or the browser itself, changes settings.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/newwindows.btn" download>Download</a>
-   Downloads: 1832
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/pagetoimage.btn" download>Download</a>
+Downloads: 4450
 
- <div class="btnframe" id="validate">
-  <h2>
-   Validate Buttons 1.1.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## New Windows Checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
+Everyone knows the problem. You surf the web, click on a link and it opens in a new window (or tab) and not in the window, where you currently are. Unchecking this button disables most of the ways, webmasters may use to open new windows, and so it's finally your choice, where you want to open links.
+
+I recommend you to disable this one after you've unchecked it, to not waste space. You most probably will never want to re-check it and will only need it again, if some other extension, or the browser itself, changes settings.
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/newwindows.btn" download>Download</a>
+Downloads: 1832
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Validate Buttons
+Version 1.1.1<br/>
+by <b>Manuel Reimer</b>
+
 This button file contains one button to validate HTML and one to validate CSS using the services of w3c.org. The tabs are loaded in background and PrefBar tries to set the background color of the tab to red for failed and green for passed, so you don't have to switch to the tab to see the result.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/validate.btn" download>Download</a>
-   Downloads: 1411
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="unpopup">
-  <h2>
-   UnPopup Button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/validate.btn" download>Download</a>
+Downloads: 1411
+
+Categories: <b>Development</b>
+Last change: <b>2010-12-05</b>
+
+
+## UnPopup Button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This button will transfer any popup window, that gets opened, back to a "real browser window", by re-enabling menu bar, any toolbar, the sidebar and the status bar. You have to enable PrefBar for popup windows, to be able to use this one.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/unpopup.btn" download>Download</a>
-   Downloads: 2483
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="tabmetaredirect">
-  <h2>
-   Meta Redirect Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/unpopup.btn" download>Download</a>
+Downloads: 2483
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Meta Redirect Checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This one will toggle "Meta Redirects" for the current tab.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabmetaredirect.btn" download>Download</a>
-   Downloads: 2262
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="killsession">
-  <h2>
-   Kill Session Button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabmetaredirect.btn" download>Download</a>
+Downloads: 2262
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Kill Session Button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This button may be useful for web developers or for people, who want to log out everywhere without closing the browser. It kills the current browser session, whithout killing the browser. To do this, it kills all session cookies and all HTTP authentifications.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/killsession.btn" download>Download</a>
-   Downloads: 3180
-  </div>
-  <div class="btninfo">
-   Categories: <b>Development</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="reloadpac">
-  <h2>
-   Reload Proxy Auto Config (PAC) Button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/killsession.btn" download>Download</a>
+Downloads: 3180
+
+Categories: <b>Development</b>
+Last change: <b>2010-12-05</b>
+
+
+## Reload Proxy Auto Config (PAC) Button
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This button immediately reloads the proxy information, if you have configured your browser for "automatic proxy configuration"
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/reloadpac.btn" download>Download</a>
-   Downloads: 3548
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="urlpathbuttons">
-  <h2>
-   Url Path Buttons 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/reloadpac.btn" download>Download</a>
+Downloads: 3548
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Url Path Buttons
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This file contains two buttons to modify the URL of the currently displayed page.<br/>
 The ".." button drops one directory level. So <i>"http://www.example.com/path1/file1.html"</i> gets <i>"http://www.example.com/path1/"</i><br/>
 The "/" button drops all directory levels. So <i>"http://www.example.com/path1/file1.html"</i> gets <i>"http://www.example.com/"</i>.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/urlpathbuttons.btn" download>Download</a>
-   Downloads: 3015
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="togglecss">
-  <h2>
-   CSS Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>Manuel Reimer</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/urlpathbuttons.btn" download>Download</a>
+Downloads: 3015
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## CSS Checkbox
+Version 1.0.1<br/>
+by <b>Manuel Reimer</b>
+
 This checkbox makes it possible to toggle CSS styling for the current tab
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglecss.btn" download>Download</a>
-   Downloads: 3987
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="fontreset">
-  <h2>
-   Font Reset Button 1.1.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
-Restores the default font size.  This is useful when you cannot remember how many times you clicked Font+ or Font-.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/fontreset.btn" download>Download</a>
-   Downloads: 2908
-  </div>
-  <div class="btninfo">
-   Categories: <b>Usability</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/togglecss.btn" download>Download</a>
+Downloads: 3987
 
- <div class="btnframe" id="imagemenulist">
-  <h2>
-   Image Menulist 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Font Reset Button
+Version 1.1.1<br/>
+by <b>David E. Ross</b>
+
+Restores the default font size. This is useful when you cannot remember how many times you clicked Font+ or Font-.
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/fontreset.btn" download>Download</a>
+Downloads: 2908
+
+Categories: <b>Usability</b>
+Last change: <b>2010-12-05</b>
+
+
+## Image Menulist
+Version 1.0.1<br/>
+by <b>David E. Ross</b>
+
 Allows switching between the three different settings for handling images:<br/>
 (1) load all,<br/>
 (2) do not load any, or<br/>
 (3) load only from the page's domain.
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/imagemenulist.btn" download>Download</a>
-   Downloads: 3216
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="profilemgr">
-  <h2>
-   Profilemanager Button 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/imagemenulist.btn" download>Download</a>
+Downloads: 3216
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Profilemanager Button
+Version 1.0.1<br/>
+by <b>David E. Ross</b>
+
 Launches Profile Manager (useful for switching profiles).<br/>
 <b>SeaMonkey only!</b>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/profilemgr.btn" download>Download</a>
-   Downloads: 2158
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
 
- <div class="btnframe" id="tabpreview">
-  <h2>
-   Tab Preview Checkbox 1.0.1
-  </h2>
-  <div class="btnauthor">
-   by
-<b>David E. Ross</b>
-  </div>
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/profilemgr.btn" download>Download</a>
+Downloads: 2158
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
+
+
+## Tab Preview Checkbox
+Version 1.0.1<br/>
+by <b>David E. Ross</b>
+
 Enables (checked) or disables (unchecked) the tooltip-like preview of tab pages.<br/>
 <b>SeaMonkey only!</b>
-  <div class="btndownload">
-   <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabpreview.btn" download>Download</a>
-   Downloads: 2003
-  </div>
-  <div class="btninfo">
-   Categories: <b>Miscellaneous</b>
-   Last change: <b>2010-12-05</b>
-  </div>
- </div>
+
+<a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/tabpreview.btn" download>Download</a>
+Downloads: 2003
+
+Categories: <b>Miscellaneous</b>
+Last change: <b>2010-12-05</b>
