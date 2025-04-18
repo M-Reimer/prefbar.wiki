@@ -8,7 +8,7 @@
       At first we need the location where we may store a "userChrome.css" file. We'll need it for the CSS hack, we need to chang text colors. The file has to be placed into the subdirectory "chrome" of your profile directory. Mozillazine has instructions on how to find your profile:
     </p>
     <p>
-      <a href="https://kb.mozillazine.org/Profile_folder">http://kb.mozillazine.org/Profile_folder</a>
+      <a href="https://kb.mozillazine.org/Profile_folder">https://kb.mozillazine.org/Profile_folder</a>
     </p>
     <p>
       In the right directory, you may already find a "userChrome-example.css". If you have it, then it's the right directory to create a new file, named "userChrome.css" and open it in the editor of your choice.
