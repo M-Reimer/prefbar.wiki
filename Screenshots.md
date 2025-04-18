@@ -26,9 +26,12 @@ Screenshots are sorted from newest to oldest.
 
 <img src="images/preferences.png" style="width: 532px; height: 405px;" alt="PrefBar preferences panel - Toolbar editor">
 
+
 <img src="images/preferences_options.png" style="width: 487px; height: 405px;" alt="PrefBar preferences panel - Options">
 
+
 <img src="images/newitem.png" style="width: 292px; height: 419px;" alt="New item window - Common">
+
 
 <img src="images/newitem_onclick.png" style="width: 292px; height: 419px;" alt="New item window - onClick">
 
