@@ -104,7 +104,7 @@
 
 <h3 id="noicons">Hiding checkboxen just to save space and using label color as indicator, without any icons</h3>
 
-<p>As we learned from this [HOWTO](How-to-Highlight-a-checkbox-in-red,-if-it's-checked%3F), we can change colour and background while in checked state. Thus, we don't need checkboxes, label colour will indicate on/off state. We can hide checkboxes and use some well-distinguishing colour and background, e.g. gray for <code>Off</code> state and yellow-on-red for <code>On</code>, this way:</p>
+<p>As we learned from this <a href="How-to-Highlight-a-checkbox-in-red,-if-it's-checked%3F">HOWTO</a>, we can change colour and background while in checked state. Thus, we don't need checkboxes, label colour will indicate on/off state. We can hide checkboxes and use some well-distinguishing colour and background, e.g. gray for <code>Off</code> state and yellow-on-red for <code>On</code>, this way:</p>
 
 <pre><code>#prefbar-buttons checkbox[id$="javascript"] .checkbox-check {
   display:none;
