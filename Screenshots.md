@@ -8,7 +8,7 @@
 <h3>Screenshots that were on addons.mozilla.org</h3>
 
 <p>
-  <img src="images/amo1.png" style="width: 640px; height: 331px;" alt="Screenshot with PrefBar toolbar items">
+  <img src="images/amo1.png" width="640" height="331" alt="Screenshot with PrefBar toolbar items">
 </p>
 <p>
   <img src="images/amo2.png" style="width: 640px; height: 383px;" alt="Screenshot of PrefBar menu">
