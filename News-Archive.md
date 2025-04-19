@@ -1,4 +1,186 @@
-  <h3 id="n2017-02-12"><b>Text URL or "TXTURL" button replaced by Firefox builtin feature</b></h3>
+  <h3 id="n2019-07-27"><b>Replicated PrefBar screenshot with up-to-date technology</b></h3>
+
+<p>
+As the PrefBar addons.mozilla.org page is no longer available, I decided
+ to host some old screenshots here, to show what PrefBar used to be.
+</p>
+<p>
+While going over the screenshots, I thought: "Wouldn't it be interesting
+ to replicate the most recent screenshot with replacement Addons?".
+</p>
+<p>
+Here is the screenshot that I used to show some features that I actually used:<br>
+<img src="images/amo1.png" width="640" height="331" alt="Screenshot with PrefBar toolbar items">
+</p>
+<p>
+And this is the same without PrefBar at all:<br>
+<img src="images/new_prefbar.png" width="722" height="396" alt="Screenshot with some replacement Addons">
+</p>
+<p>
+Used Addons:
+</p>
+<ul>
+<li><a href="https://addons.mozilla.org/firefox/addon/togglereferrer/">Toggle Referrer</a></li>
+<li><a href="https://addons.mozilla.org/firefox/addon/disable-javascript/">Disable JavaScript</a></li>
+<li><a href="https://addons.mozilla.org/firefox/addon/undoclosetabbutton/">Undo Close Tab</a></li>
+<li><a href="https://addons.mozilla.org/firefox/addon/empty-cache-button/">Empty Cache Button</a></li>
+<li><a href="https://addons.mozilla.org/firefox/addon/uaswitcher/">User-Agent Switcher</a></li>
+</ul>
+<p>
+I didn't add anything to toggle Flash. I have uninstalled Flash completely on all my devices years ago.
+</p>
+
+  <div class="newsfoot">2019-07-27 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2019-07-19"><b>Alternative global website color toggler available</b></h3>
+
+<p>
+I've already created a website color toggler which works per tab: <a href="https://addons.mozilla.org/firefox/addon/togglewebsitecolors/">Toggle Website Colors (Tab)</a>.
+ This solution has the advantage that it only changes colors on one tab 
+and doesn't modify all other tabs and windows. This works well for 
+everyone who wants to have something handy for some rare cases where 
+websites have bad readable colors.
+</p>
+<p>
+But this "per tab" solution pointed out to have some limitations for 
+everyone who wants to remove author-defined colors for all websites (for
+ some kind of "global dark theme). In the meantime the Firefox built-in 
+color toggle feature, which was used by PrefBar, also got available to 
+WebExtensions, so it is now possible to offer this as a second option 
+for toggling website colors: <a href="https://addons.mozilla.org/firefox/addon/toggleglobalcolors/">Toggle Website Colors (Global)</a>.
+</p>
+<p>
+So now you have the choice: Selective "per tab" color toggling, which 
+may have some limitations as it is limited to what I can do with CSS 
+without breaking too much pages, or the "global" color toggling, which 
+controls a Firefox feature inside the renderer.
+</p>
+      
+  <div class="newsfoot">2019-07-19 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2019-01-23"><b>Some more "toggle icons" finished</b></h3>
+  
+<p>
+Actually these "toggle thingies" are surprisingly easy to make, so I've made a few more:
+</p>
+<ul>
+  <li><a href="https://addons.mozilla.org/firefox/addon/togglecache/">Toggle Cache</a></li>
+  <li><a href="https://addons.mozilla.org/firefox/addon/toggleanigif/">Toggle Animated GIF</a></li>
+  <li><a href="https://addons.mozilla.org/firefox/addon/togglecookies/">Toggle Cookies</a></li>
+</ul>
+      
+  <div class="newsfoot">2019-01-23 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2019-01-13"><b>Another replacement addon ready: Toggle Fonts</b></h3>
+  
+<p>
+If you want to toggle website fonts with just one click (just like the 
+PrefBar "Fonts" checkbox allowed to do), then feel free to try my latest
+ Addon:
+</p>
+<p>
+<a href="https://addons.mozilla.org/firefox/addon/togglefonts/">Toggle Fonts</a>
+</p>
+      
+  <div class="newsfoot">2019-01-13 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2018-06-23"><b>Replacement for the Language menulist available</b></h3>
+  
+<p>
+After some time, I decided to create another "PrefBar functionality replacement Addon".
+</p>
+<p>
+To test multilingual websites it may be required to switch the browser 
+language, sent to the webserver, to test the automatic language switch 
+on the webserver. This is what my new Addon "Language Switch" is meant 
+for. You may create a list of language identifiers, in the way you need 
+it for your testing, just like it was possible with PrefBar.
+</p>
+<p>
+You may find the new Addon here: <a href="https://addons.mozilla.org/firefox/addon/languageswitch/">Language Switch</a>
+</p>
+      
+  <div class="newsfoot">2018-06-23 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2017-10-21"><b>Standalone replacement for "Referrer checkbox" available</b></h3>
+  
+<p>
+I've created a simple "Referrer toggle" Addon for everyone who wants to 
+disable this "feature" by default. It is already reviewed by Mozilla and
+ can be installed from here: <a href="https://addons.mozilla.org/firefox/addon/togglereferrer/">Toggle Referrer</a>
+</p>
+      
+  <div class="newsfoot">2017-10-21 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2017-07-03"><b>Standalone replacement for "Page2Image" button available</b></h3>
+  
+<p>
+If you need a "Firefox 57 proof" replacement for the "Page2Image" button, please have a look at this one: <a href="https://addons.mozilla.org/firefox/addon/savescreenshot/">Save Screenshot</a>.
+</p>
+      
+  <div class="newsfoot">2017-07-03 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2017-06-05"><b>Standalone addon available which replaces 
+"Colors" checkbox. Migration planning list online. Please tell me which 
+buttons you need!</b></h3>
+  
+<p>
+My second standalone "PrefBar button" is online: <a href="https://addons.mozilla.org/de/firefox/addon/togglewebsitecolors/">Toggle Website Colors</a>.
+</p>
+<p>
+This replaces one of the most requested features: The colors checkbox. 
+This makes it possible to read pages with a bad color choice more easily
+ by disabling all the colors, so you can read the text "black on white".<br>
+The addon adds this feature to the browser context menu, so you don't 
+need to waste space on your toolbar. This way you can have the addon 
+enabled all the time and if you need to disable colors once in a while, 
+it is directly availble.
+</p>
+<p>
+I've also published a page with my <a href="http://prefbar.tuxfamily.org/migration.html">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="http://prefbar.tuxfamily.org/community.html">mozillazine forum thread</a>!
+ Please also tell me if you did own buttons and want me to port them to 
+WebExtensions. Otherwise it would be your job to do this until Firefox 
+57 is out!
+</p>
+      
+  <div class="newsfoot">2017-06-05 - Manuel Reimer</div>
+  <hr class="newssep">
+
+  <h3 id="n2017-05-06"><b>First standalone addon available which replaces "Restore Tab" button on PrefBar</b></h3>
+  
+<p>
+I've created a first standalone Addon to replace the "Restore Tab" button, which was provided by PrefBar, so far.
+</p>
+<p>
+You can download "Undo Close Tab" button from here: <a href="https://addons.mozilla.org/firefox/addon/undoclosetabbutton/">Undo Close Tab</a>
+</p>
+<p>
+I strongly recommend everyone to remove "Restore Tab" from PrefBar and get the new Addon as replacement.
+</p>
+<p>
+I'm still working on some more buttons, but some of them need API which 
+is only available with Firefox 54. So stay tuned for further updates on 
+more Addons.
+</p>
+<p>
+Just as a reminder: My plan is to port all buttons, that <b>I need</b> 
+into standalone Addons. PrefBar itself will no longer work with Firefox 
+57 and higher! If there are PrefBar buttons, you don't want to loose, 
+then please tell me so we can find a possible solution.
+</p>
+      
+  <div class="newsfoot">2017-05-06 - Manuel Reimer</div>
+  <hr class="newssep">
+
+
+<h3 id="n2017-02-12"><b>Text URL or "TXTURL" button replaced by Firefox builtin feature</b></h3>
   
 <p>
 I've got some reports, that the "TXTURL" button no longer works. Yes, this is true as the new Firefox backend (electrolysis) would basically require a rewrite of this button. But as Firefox itself has a feature like this, I'm not going to do this.
