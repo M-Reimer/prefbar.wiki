@@ -37,7 +37,7 @@
   -moz-appearance: none !important;
   background-color: red !important;
 }
-    </pre>
+</pre>
     <p>
       The values in red letters are those, where you may edit for your needs. The first value is the ID, you found out in the first step of this Howto. The second value is the state of the checkbox, where it gets red. If you replace "true" with "false", there, then your checkbox will be red when disabled.
     </p>
@@ -51,7 +51,7 @@
   -moz-appearance: none !important;
   background-color: red !important;
 }
-    </pre>
+</pre>
     <p>
       Be sure, you add the comma between the lines!
     </p>
