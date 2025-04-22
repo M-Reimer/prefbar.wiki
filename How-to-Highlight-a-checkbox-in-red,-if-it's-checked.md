@@ -11,8 +11,7 @@
     <p>
       At first, you have to find out the ID of the button, you want to have coloured in one if its switch states. The easiest way to do this is to right-click on the checkbox, you want to color, and choose "Edit button ..." in the context menu. The ID is the first entry in the "PrefBar button editor" window. For the JavaScript checkbox, it would be just
     </p>
-    <pre>
-javascript
+    <pre>javascript
     </pre>
   </li>
 
