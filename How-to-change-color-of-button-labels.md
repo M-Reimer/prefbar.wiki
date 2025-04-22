@@ -19,14 +19,14 @@
     <p>
       Now, as we have an open editor with our "userChrome.css" file, we can go on with adding the CSS, we need:
     </p>
-    <pre><code>
+<pre><code>
 #prefbar-buttons toolbaritem > *,
 #prefbar-buttons .toolbarbutton-text,
 #prefbar-buttons description
 {
   color: gray !important;
 }
-    </code></pre>
+</code></pre>
   </li>
 
   <li>
