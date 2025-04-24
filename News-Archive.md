@@ -287,10 +287,10 @@ In the navigation you find the howtos below "Documentation". The new entries are
 </p>
 <ul>
   <li>
-<a href="howtos/icons.html">How to use icons instead of text labels on PrefBar buttons.</a>
+<a href="How-to-use-icons-instead-of-text-labels-on-PrefBar-buttons">How to use icons instead of text labels on PrefBar buttons.</a>
   </li>
   <li>
-<a href="howtos/tooltip.html">How to attach tooltips to PrefBar buttons</a>
+<a href="How-to-attach-tooltips-to-PrefBar-buttons">How to attach tooltips to PrefBar buttons</a>
   </li>
 </ul>
   
