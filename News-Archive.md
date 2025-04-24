@@ -144,7 +144,7 @@ enabled all the time and if you need to disable colors once in a while,
 it is directly availble.
 </p>
 <p>
-I've also published a page with my <a href="http://prefbar.tuxfamily.org/migration.html">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="http://prefbar.tuxfamily.org/community.html">mozillazine forum thread</a>!
+I've also published a page with my <a href="https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">mozillazine forum thread</a>!
  Please also tell me if you did own buttons and want me to port them to 
 WebExtensions. Otherwise it would be your job to do this until Firefox 
 57 is out!
@@ -203,7 +203,7 @@ I consider this as the official replacement of the mentioned button. The TXTURL 
   <h3 id="n2016-08-01"><b>Update about successor of PrefBar</b></h3>
   
 <p>
-I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="http://prefbar.tuxfamily.org/community.html">forum thread</a> or send me <a href="http://prefbar.tuxfamily.org/help/feedback.html#myaddress">mails</a>.
+I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">forum thread</a> or send me <a href="http://prefbar.tuxfamily.org/help/feedback.html#myaddress">mails</a>.
 </p>
 <p>
 In my first post about the possible future situation, I may have underestimated the API situation (status of the future WebExtensions API) a bit. As Mozilla is already asking developers to use the new API for new Addons, I thought it would be more feature-complete, but in fact I think they are doing this to get feedback about which features are missing by developers.  To be honest, I don't have time for that. I'll start with the new API as soon as it is at least 80% feature-complete. So far it seems like it may take pretty much time until I even can do first trys with it.
@@ -318,7 +318,7 @@ This release is prepared for the upcoming "multiprocess support" (electrolysis) 
 To fix a few of the current problems (non-working colors checkbox, non-working button import from "More buttons" page, ...) I've prepared a release candidate for PrefBar 6.6. Please report any problems, you still have with this, either via mail or via Bugzilla.
 </p>
 <p>
-You may download the release candidate from here: <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.6rc1.xpi">PrefBar 6.6 RC1</a> MD5: 88ae30f40f46dd0746b73026abf0a4bd
+You may download the release candidate from here: <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">PrefBar 6.6 RC1</a> MD5: 88ae30f40f46dd0746b73026abf0a4bd
 </p>
 <p>
 <a href="http://forums.mozillazine.org/viewtopic.php?p=14154155#p14154155">Comments</a>
@@ -564,7 +564,7 @@ While doing so, I fixed and improved some of the buttons:
   Some bugs have been reported to me (thank you very much to the reporters!), so I'll create a second RC to allow interested people to test the current status with all bugs, I got reported, fixed.
   </p>
   <p>
-  You may get PrefBar 6.0 RC2 <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.0rc2.xpi">from here</a>
+  You may get PrefBar 6.0 RC2 <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">from here</a>
   </p>
   
   <div class="newsfoot">2011-07-03 - Manuel Reimer</div>
@@ -576,7 +576,7 @@ While doing so, I fixed and improved some of the buttons:
   Most important news first: PrefBar 6.0 RC1 is ready for testing. Maybe someone wants to help me with fixing last bugs before this one gets final?
   </p>
   <p>
-  Download <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.0rc1.xpi">from here</a>
+  Download <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">from here</a>
   </p>
   <p>
   Next, I want to write a few sentences about the move of PrefBar to tuxfamily.org. So far I didn't write anything about this. Main reason is, that I've found a security hole on mozdev.org about three years ago. It took me much time and many mails until finally someone even tried to resolve this issue. As a word of "thank you" they finally disabled PHP for the PrefBar project without asking me first, which actually destroyed the layout of the PrefBar homepage. I already started creating a new hosting on tuxfamily.org, as they offer more services and have a more secure hosting platform. The disabling of PHP forced me to move over to the new homepage as soon as possible.
@@ -734,7 +734,7 @@ To subscribe to the Newsfeed, you just have to click the orange button on the ri
 I've uploaded another "test version" for the upcoming PrefBar 5.0 release. It would be great, if as much people, as possible, could give this a try, so bugs, I didn't find, so far, can be fixed. Nearly any code line has been touched in the way from PrefBar 4.3.2 to this release, so there unfortunately is a good chance, something got broken in this process. If noone finds any bugs, a final version will be published next week.
   </p>
   <p>
-The new test version is available <a href="http://prefbar.tuxfamily.org/installation.html#experimental">here</a>.
+The new test version is available <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">here</a>.
   </p>
   
   <div class="newsfoot">2010-01-23 - Manuel Reimer</div>
