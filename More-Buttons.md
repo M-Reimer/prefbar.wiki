@@ -145,8 +145,8 @@ To activate the new locale, you have three options:
 
 <ul>
   <li>The next window, you open after changing the locale, uses the locale, you selected.</li>
-  <li>You may use the "Reload Browser" button of the <a href="http://prefbar.tuxfamily.org/buttons.html#addondeveloper">Addon Developer Buttons</a> button set, to reload the current browser window with the new locale setting applied.</li>
-  <li>The <a href="http://prefbar.tuxfamily.org/buttons.html#restartbrowser">Restart browser button</a> can be used to quickly restart the full browser with the locale, you selected in the menulist</li>
+  <li>You may use the "Reload Browser" button of the <a href="#addon-developer-buttons">Addon Developer Buttons</a> button set, to reload the current browser window with the new locale setting applied.</li>
+  <li>The <a href="#restart-browser-button">Restart browser button</a> can be used to quickly restart the full browser with the locale, you selected in the menulist</li>
 </ul>
 
 <a href="https://raw.githubusercontent.com/M-Reimer/prefbar/refs/heads/master/buttons/localeswitch.btn" download>Download</a>
