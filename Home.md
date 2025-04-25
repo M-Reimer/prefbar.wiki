@@ -16,3 +16,6 @@ The source code of PrefBar is in this GitHub repository. To make all the additio
 * [Archive of the newsfeed](News-Archive)
 * [More Buttons](More-Buttons)
 * [Screenshots](Screenshots)
+
+## Interesting links
+* [Why Did Mozilla Remove XUL Add-ons?](https://yoric.github.io/post/why-did-mozilla-remove-xul-addons/)
