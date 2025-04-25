@@ -1,6 +1,6 @@
 <p>Suppose you added Cookies checkbox to PrefBar and, to save space, labeled it just <code>C</code>. If you don't use it often, you would forgot what <code>C</code> stands for, is it <code>Cookies</code> or is it <code>Colours</code>? A tooltip would be of great use here.</p>
 
-<p>Maybe PrefBar will support tooltips in future releases, but so far, as a workaround, we can emulate them using technique described <a href="How-to-Highlight-a-checkbox-in-red,-if-it's-checked%3F">here</a> and <a href="How-to-change-color-of-button-labels%3F">here</a>, changing PrefBar appearance via userChrome.css.</p>
+<p>Maybe PrefBar will support tooltips in future releases, but so far, as a workaround, we can emulate them using technique described <a href="How-to-Highlight-a-checkbox-in-red,-if-it's-checked">here</a> and <a href="How-to-change-color-of-button-labels">here</a>, changing PrefBar appearance via userChrome.css.</p>
 
 <p>While in general CSS sucks (well known fact), in most cases we can use some trickery and adhockery to achieve our purposes. This time, we use <code>:after</code> pseudo-element as a container for our tooltip and <code>:hover</code> pseudo-class to make it show up on mouse over.</p>
 

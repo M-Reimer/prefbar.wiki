@@ -144,7 +144,7 @@ enabled all the time and if you need to disable colors once in a while,
 it is directly availble.
 </p>
 <p>
-I've also published a page with my <a href="http://prefbar.tuxfamily.org/migration.html">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="http://prefbar.tuxfamily.org/community.html">mozillazine forum thread</a>!
+I've also published a page with my <a href="https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">mozillazine forum thread</a>!
  Please also tell me if you did own buttons and want me to port them to 
 WebExtensions. Otherwise it would be your job to do this until Firefox 
 57 is out!
@@ -203,7 +203,7 @@ I consider this as the official replacement of the mentioned button. The TXTURL 
   <h3 id="n2016-08-01"><b>Update about successor of PrefBar</b></h3>
   
 <p>
-I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="http://prefbar.tuxfamily.org/community.html">forum thread</a> or send me <a href="http://prefbar.tuxfamily.org/help/feedback.html#myaddress">mails</a>.
+I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">forum thread</a> or send me <a href="http://prefbar.tuxfamily.org/help/feedback.html#myaddress">mails</a>.
 </p>
 <p>
 In my first post about the possible future situation, I may have underestimated the API situation (status of the future WebExtensions API) a bit. As Mozilla is already asking developers to use the new API for new Addons, I thought it would be more feature-complete, but in fact I think they are doing this to get feedback about which features are missing by developers.  To be honest, I don't have time for that. I'll start with the new API as soon as it is at least 80% feature-complete. So far it seems like it may take pretty much time until I even can do first trys with it.
@@ -287,10 +287,10 @@ In the navigation you find the howtos below "Documentation". The new entries are
 </p>
 <ul>
   <li>
-<a href="howtos/icons.html">How to use icons instead of text labels on PrefBar buttons.</a>
+<a href="How-to-use-icons-instead-of-text-labels-on-PrefBar-buttons">How to use icons instead of text labels on PrefBar buttons.</a>
   </li>
   <li>
-<a href="howtos/tooltip.html">How to attach tooltips to PrefBar buttons</a>
+<a href="How-to-attach-tooltips-to-PrefBar-buttons">How to attach tooltips to PrefBar buttons</a>
   </li>
 </ul>
   
@@ -318,7 +318,7 @@ This release is prepared for the upcoming "multiprocess support" (electrolysis) 
 To fix a few of the current problems (non-working colors checkbox, non-working button import from "More buttons" page, ...) I've prepared a release candidate for PrefBar 6.6. Please report any problems, you still have with this, either via mail or via Bugzilla.
 </p>
 <p>
-You may download the release candidate from here: <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.6rc1.xpi">PrefBar 6.6 RC1</a> MD5: 88ae30f40f46dd0746b73026abf0a4bd
+You may download the release candidate from here: <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">PrefBar 6.6 RC1</a> MD5: 88ae30f40f46dd0746b73026abf0a4bd
 </p>
 <p>
 <a href="http://forums.mozillazine.org/viewtopic.php?p=14154155#p14154155">Comments</a>
@@ -357,7 +357,7 @@ The new release also contains many fixes for the new Firefox 29 interface (Austr
   <h3 id="n2014-01-12_2"><b>Checkbox "Full Page Zoom" updated</b></h3>
   
 <p>
-I've updated the "<a href="http://prefbar.tuxfamily.org/buttons.html#fullpagezoom">Full Page Zoom</a>" checkbox to use a Firefox builtin feature to toggle the setting.
+I've updated the "<a href="More-Buttons#full-page-zoom-checkbox">Full Page Zoom</a>" checkbox to use a Firefox builtin feature to toggle the setting.
 </p>
 <p>
 With this change, you no longer have to reload the page to see the effect.
@@ -429,13 +429,13 @@ At some point I finally want to get rid of backwards compatibility with the old 
 While doing so, I fixed and improved some of the buttons:
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#cleardlmgr">Clear Download Manager Button</a> now uses a PrefBar builtin function so most probably no future updates will be needed for this button.
+  The <a href="More-Buttons#clear-download-manager-button">Clear Download Manager Button</a> now uses a PrefBar builtin function so most probably no future updates will be needed for this button.
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#clonetab">Clone Tab Button</a> and <a href="http://prefbar.tuxfamily.org/buttons.html#reloadpac">Reload Proxy Auto Config (PAC) Button</a> now works again with latest Firefox releases.
+  The <a href="More-Buttons#clone-tab-button">Clone Tab Button</a> and <a href="More-Buttons#reload-proxy-auto-config-pac-button">Reload Proxy Auto Config (PAC) Button</a> now works again with latest Firefox releases.
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#ebaynegs">eBayNegs Button</a> has been fixed to work with the current eBay website layout.
+  The <a href="More-Buttons#ebaynegs-button">eBayNegs Button</a> has been fixed to work with the current eBay website layout.
   </p>
   
   <div class="newsfoot">2013-07-22 - Manuel Reimer</div>
@@ -453,13 +453,13 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2012-02-27"><b>New button "Locale Switch Menulist", updated "Online Checkbox"</b></h3>
   
   <p>
-  On the "More buttons" page, you'll find a new button called "<a href="http://prefbar.tuxfamily.org/buttons.html#localeswitch">Locale Switch Menulist</a>". This is a very useful tool for addon developers, who want to test their addon in a different language, easily. Also have a look at the button description for more info.
+  On the "More buttons" page, you'll find a new button called "<a href="More-Buttons#locale-switch-menulist">Locale Switch Menulist</a>". This is a very useful tool for addon developers, who want to test their addon in a different language, easily. Also have a look at the button description for more info.
   </p>
   <p>
   Thanks to Norah for sharing!
   </p>
   <p>
-  The "<a href="http://prefbar.tuxfamily.org/buttons.html#onlinecheckbox">Online Checkbox</a>" was updated to work in current PrefBar releases. The new version properly updates, if the online status changes, and not longer throws errors on error console.
+  The "<a href="More-Buttons#online-checkbox">Online Checkbox</a>" was updated to work in current PrefBar releases. The new version properly updates, if the online status changes, and not longer throws errors on error console.
   </p>
   
   <div class="newsfoot">2012-02-27 - Manuel Reimer</div>
@@ -468,7 +468,7 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2012-01-22"><b>New button set "Addon Developer Buttons"</b></h3>
   
   <p>
-  This <a href="http://prefbar.tuxfamily.org/buttons.html#addondeveloper">set of buttons</a> contains 5 buttons, useful for addon development. It contains checkboxes for a few pref toggles, useful for developers, and a button, which reloads the current browser window, including all overlays, without needing to restart the full browser process!
+  This <a href="More-Buttons#addon-developer-buttons">set of buttons</a> contains 5 buttons, useful for addon development. It contains checkboxes for a few pref toggles, useful for developers, and a button, which reloads the current browser window, including all overlays, without needing to restart the full browser process!
   </p>
   <p>
   Thanks to Norah for sharing!
@@ -486,10 +486,10 @@ While doing so, I fixed and improved some of the buttons:
   Two new buttons are available in the button database.
   </p>
   <p>
-  "<a href="http://prefbar.tuxfamily.org/buttons.html#deldomaincookies">Clear Domain Cookies</a>" clears all cookies belonging to the domain of the currently active browser tab.
+  "<a href="More-Buttons#clear-domain-cookies">Clear Domain Cookies</a>" clears all cookies belonging to the domain of the currently active browser tab.
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#tabfocuscheckbox">Tab Focus Checkbox</a> toggles if new tabs should be loaded in foreground or background.
+  The <a href="More-Buttons#tab-focus-checkbox">Tab Focus Checkbox</a> toggles if new tabs should be loaded in foreground or background.
   </p>
   
   <div class="newsfoot">2011-12-08 - Manuel Reimer</div>
@@ -501,10 +501,10 @@ While doing so, I fixed and improved some of the buttons:
   Two new buttons are available in the button database.
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#expirehistory">Expire History Button</a> allows the user to expire and delete entries from the browser history older than a specified number of days. Thanks to David E. Ross for sharing his work.
+  The <a href="More-Buttons#expire-history-button">Expire History Button</a> allows the user to expire and delete entries from the browser history older than a specified number of days. Thanks to David E. Ross for sharing his work.
   </p>
   <p>
-  The <a href="http://prefbar.tuxfamily.org/buttons.html#permissionsmenu">Permissions Menu</a> gives quick access to the page permission dialogs for popups, images, installation and cookies (and restores access to those on SeaMonkey).
+  The <a href="More-Buttons#permissions-menu">Permissions Menu</a> gives quick access to the page permission dialogs for popups, images, installation and cookies (and restores access to those on SeaMonkey).
   </p>
   
   <div class="newsfoot">2011-10-17 - Manuel Reimer</div>
@@ -513,10 +513,10 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2011-08-07"><b>New Button "Cookie Behavior Menulist", "Server Info Button" updated</b></h3>
   
   <p>
-  A new PrefBar button is available, which allows you to have finer control on how cookies are accepted. The <a href="http://prefbar.tuxfamily.org/buttons.html#cookiebehaviormenulist">Cookie Behavior Menulist</a>. Thanks to David E. Ross for sharing his work.
+  A new PrefBar button is available, which allows you to have finer control on how cookies are accepted. The <a href="More-Buttons#cookie-behavior-menulist">Cookie Behavior Menulist</a>. Thanks to David E. Ross for sharing his work.
   </p>
   <p>
-  You may also find a updated <a href="http://prefbar.tuxfamily.org/buttons.html#serverinfo">Server Info Button</a>, which has been fixed to work with hotkeys, which caused some problems (error messages in error console) in previous versions.
+  You may also find a updated <a href="More-Buttons#server-info-button">Server Info Button</a>, which has been fixed to work with hotkeys, which caused some problems (error messages in error console) in previous versions.
   </p>
   <p>
   Please note, that both buttons require you to have PrefBar 6.0.1 installed, as the new button format can't be imported by older PrefBar releases!
@@ -564,7 +564,7 @@ While doing so, I fixed and improved some of the buttons:
   Some bugs have been reported to me (thank you very much to the reporters!), so I'll create a second RC to allow interested people to test the current status with all bugs, I got reported, fixed.
   </p>
   <p>
-  You may get PrefBar 6.0 RC2 <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.0rc2.xpi">from here</a>
+  You may get PrefBar 6.0 RC2 <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">from here</a>
   </p>
   
   <div class="newsfoot">2011-07-03 - Manuel Reimer</div>
@@ -576,7 +576,7 @@ While doing so, I fixed and improved some of the buttons:
   Most important news first: PrefBar 6.0 RC1 is ready for testing. Maybe someone wants to help me with fixing last bugs before this one gets final?
   </p>
   <p>
-  Download <a href="http://downloads.tuxfamily.org/prefbar/prefbar-6.0rc1.xpi">from here</a>
+  Download <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">from here</a>
   </p>
   <p>
   Next, I want to write a few sentences about the move of PrefBar to tuxfamily.org. So far I didn't write anything about this. Main reason is, that I've found a security hole on mozdev.org about three years ago. It took me much time and many mails until finally someone even tried to resolve this issue. As a word of "thank you" they finally disabled PHP for the PrefBar project without asking me first, which actually destroyed the layout of the PrefBar homepage. I already started creating a new hosting on tuxfamily.org, as they offer more services and have a more secure hosting platform. The disabling of PHP forced me to move over to the new homepage as soon as possible.
@@ -588,7 +588,7 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2010-10-28"><b>Some new buttons on "More buttons" page</b></h3>
   
   <p>
-  I've uploaded six new buttons to the "<a href="http://prefbar.tuxfamily.org/buttons.html">More buttons</a>" page. Please have a look and import what you like.
+  I've uploaded six new buttons to the "<a href="More-Buttons">More buttons</a>" page. Please have a look and import what you like.
   </p>
   
   <div class="newsfoot">2010-10-28 - Manuel Reimer</div>
@@ -600,7 +600,7 @@ While doing so, I fixed and improved some of the buttons:
   With my last update of Bookmarkmanager Button, I missed to upload the new button file. If you are interested in an updated button, please try again, now.
   </p>
   <p>
-  As someone asked me to also update "Print Menu", to work with Firefox 4.x beta versions, you may now find a new version of this button here: <a href="http://prefbar.tuxfamily.org/buttons.html#printmenu">Print Menu</a>
+  As someone asked me to also update "Print Menu", to work with Firefox 4.x beta versions, you may now find a new version of this button here: <a href="More-Buttons#print-menu">Print Menu</a>
   </p>
   
   <div class="newsfoot">2010-10-06 - Manuel Reimer</div>
@@ -609,7 +609,7 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2010-10-04"><b>Bookmarkmanager Button updated for FF 4.x beta</b></h3>
   
   <p>
-  I just released a modified version of the Bookmarkmanager Button, which should work with current Firefox 4 beta versions. I don't give support for Firefox beta versions, but I thought someone may be interested in the update. You may get the button here: <a href="http://prefbar.tuxfamily.org/buttons.html#mgbookmarks">Bookmarkmanager Button</a>
+  I just released a modified version of the Bookmarkmanager Button, which should work with current Firefox 4 beta versions. I don't give support for Firefox beta versions, but I thought someone may be interested in the update. You may get the button here: <a href="More-Buttons#bookmarkmanager-button">Bookmarkmanager Button</a>
   </p>
   
   <div class="newsfoot">2010-10-04 - Manuel Reimer</div>
@@ -627,11 +627,11 @@ I have uploaded PrefBar 5.1.1 to addons.mozilla.org, which will be available for
   <h3 id="n2010-06-15"><b>New version of "Infolist Button". New button "Geolocation Checkbox"</b></h3>
   
   <p>
-Two changes have been made on the <a href="http://prefbar.tuxfamily.org/buttons.html">More button</a> page:
+Two changes have been made on the <a href="More-Buttons">More button</a> page:
   </p>
   <ul>
-<li><a href="http://prefbar.tuxfamily.org/buttons.html#infolist">Infolist Button</a> updated: The new version of this button now supports current nightly versions, which use a new addon manager. I also removed old SeaMonkey 1.x support code in this new version.</li>
-<li><a href="http://prefbar.tuxfamily.org/buttons.html#geolocation">Geolocation Checkbox</a> added: This checkbox allows to disable the <a href="http://www.mozilla.com/en-US/firefox/geolocation/">geolocation feature</a>, built into current browsers, completely. Most people won't need this, as this feature is always "opt-in", means SeaMonkey/Firefox asks you for every domain, if you want to make this page know your (mostly very inaccurate) position.</li>
+<li><a href="More-Buttons#infolist-button">Infolist Button</a> updated: The new version of this button now supports current nightly versions, which use a new addon manager. I also removed old SeaMonkey 1.x support code in this new version.</li>
+<li><a href="More-Buttons#geolocation-checkbox">Geolocation Checkbox</a> added: This checkbox allows to disable the <a href="https://www.mozilla.com/en-US/firefox/geolocation/">geolocation feature</a>, built into current browsers, completely. Most people won't need this, as this feature is always "opt-in", means SeaMonkey/Firefox asks you for every domain, if you want to make this page know your (mostly very inaccurate) position.</li>
   </ul>
   
   <div class="newsfoot">2010-06-15 - Manuel Reimer</div>
@@ -734,7 +734,7 @@ To subscribe to the Newsfeed, you just have to click the orange button on the ri
 I've uploaded another "test version" for the upcoming PrefBar 5.0 release. It would be great, if as much people, as possible, could give this a try, so bugs, I didn't find, so far, can be fixed. Nearly any code line has been touched in the way from PrefBar 4.3.2 to this release, so there unfortunately is a good chance, something got broken in this process. If noone finds any bugs, a final version will be published next week.
   </p>
   <p>
-The new test version is available <a href="http://prefbar.tuxfamily.org/installation.html#experimental">here</a>.
+The new test version is available <a href="https://github.com/M-Reimer/prefbar/releases/tag/initial">here</a>.
   </p>
   
   <div class="newsfoot">2010-01-23 - Manuel Reimer</div>
@@ -743,7 +743,7 @@ The new test version is available <a href="http://prefbar.tuxfamily.org/installa
   <h3 id="n2010-01-04"><b>InfoList button updated</b></h3>
   
   <p>
-A new <a href="http://prefbar.tuxfamily.org/buttons.html#infolist">InfoList button</a> is available, which makes the button work on the current SeaMonkey trunk.
+A new <a href="More-Buttons#infolist-button">InfoList button</a> is available, which makes the button work on the current SeaMonkey trunk.
   </p>
   
   <div class="newsfoot">2010-01-04 - Manuel Reimer</div>
@@ -801,7 +801,7 @@ You may have a look at the  <a href="http://prefbar.tuxfamily.org/help/newstuff.
 Another big change is, that PrefBar now officially works on <b>SeaMonkey 2.0</b>. It worked in the past, too, and a few people already used it there, but now I'm officially supporting SM 2.0, while I'll now start to fade out SeaMonkey 1.x support.
   </p>
   <p>
-I've also uploaded new versions of two buttons. The <a href="http://prefbar.tuxfamily.org/buttons.html#infolist">Infolist button</a>, which had to be updated to support the addon manager, now available in SeaMonkey 2.0 (this also makes this button work in Firefox) and the <a href="http://prefbar.tuxfamily.org/buttons.html#mgbookmarks">Bookmarkmanager button</a> which needed a small fix to be able to open the bookmark manager in SeaMonkey 2.0.
+I've also uploaded new versions of two buttons. The <a href="More-Buttons#infolist-button">Infolist button</a>, which had to be updated to support the addon manager, now available in SeaMonkey 2.0 (this also makes this button work in Firefox) and the <a href="More-Buttons#bookmarkmanager-button">Bookmarkmanager button</a> which needed a small fix to be able to open the bookmark manager in SeaMonkey 2.0.
   </p>
   
   <div class="newsfoot">2009-11-09 - Manuel Reimer</div>
@@ -810,7 +810,7 @@ I've also uploaded new versions of two buttons. The <a href="http://prefbar.tuxf
   <h3 id="n2009-10-05"><b>New version of Referer Spoof Menulist</b></h3>
   
   <p>
-As Referer Spoof Menulist got broken by a change, I had to do, to get PrefBar to work in Firefox 3.5, I uploaded a new version of this button. The new version is available <a href="http://prefbar.tuxfamily.org/buttons.html#refererspoof">here</a>.
+As Referer Spoof Menulist got broken by a change, I had to do, to get PrefBar to work in Firefox 3.5, I uploaded a new version of this button. The new version is available <a href="More-Buttons#referer-spoof-menulist">here</a>.
   </p>
   
   <div class="newsfoot">2009-10-05 - Manuel Reimer</div>
@@ -838,11 +838,11 @@ You may have a look at the  <a href="help/newstuff.html#v4.2">Changelog</a> for 
 I've uploaded three new buttons, I've been working on. Please check them and tell me, if you have any problems.
   </p>
   <ul>
-<li><a href="http://prefbar.tuxfamily.org/buttons.html#pagetojpeg">Page2Image Button</a><br/>
+<li><a href="More-Buttons#page2image-button">Page2Image Button</a><br/>
   This is next version of the old "Page2Jpeg" Button. It'll also save your currently visible page to one big image file, but lets you choose between JPEG and PNG for the output format.</li>
-<li><a href="http://prefbar.tuxfamily.org/buttons.html#newwindows">New Windows Checkbox</a><br/>
+<li><a href="More-Buttons#new-windows-checkbox">New Windows Checkbox</a><br/>
   This, most probably, is the most important new button. Anything, it does, is to allow <b>you</b> to choose where to open new links, by disabling nearly all ways, a webmaster can use to cause your browser to open new windows.</li>
-<li><a href="http://prefbar.tuxfamily.org/buttons.html#ebaynegs">eBayNegs Button</a><br/>
+<li><a href="More-Buttons#ebaynegs-button">eBayNegs Button</a><br/>
   If you have a eBay article page open in your current tab, then this button quickly opens a list of all neutral and negative feedbacks of the eBay member, selling this article.</li>
   </ul>
   
@@ -867,7 +867,7 @@ The first Howto is one, which shows how checkboxes may be colored, depending on 
   <h3 id="nARCHIVE2"><b>Uploaded new Button: Validate Buttons 1.0</b></h3>
   
 <p>
-A new button file to validate your pages is available <a href="buttons.html#validate">here</a>. It contains one button to validate HTML and one to validate CSS.
+A new button file to validate your pages is available <a href="More-Buttons#validate-buttons">here</a>. It contains one button to validate HTML and one to validate CSS.
 </p>
   
   <div class="newsfoot">2008-10-23 - Manuel Reimer</div>
@@ -882,7 +882,7 @@ I've uploaded a new PrefBar release which primarly fixes bugs with Firefox 3.0, 
 If you don't use Firefox 3.0 or don't use grippies in SeaMonkey, then you most probably don't need this update!
 </p>
 <p>
-I also updated the <a href="buttons.html#fontreset">Font Reset Button</a> to work with Firefox 3.0.
+I also updated the <a href="More-Buttons#font-reset-button">Font Reset Button</a> to work with Firefox 3.0.
 </p>
   
   <div class="newsfoot">2008-07-29 - Manuel Reimer</div>
@@ -894,8 +894,8 @@ I also updated the <a href="buttons.html#fontreset">Font Reset Button</a> to wor
 I've uploaded bugfix releases of two buttons:
 </p>
 <ul>
-<li><a href="buttons.html#pagetojpeg">Page2Jpeg Button</a> placed copies of the big image files into the download manager database. See <a href="https://www.mozdev.org/bugs/show_bug.cgi?id=19454">Bug 19454</a>.</li>
-<li><a href="buttons.html#refererspoof">Referer Spoof Menulist</a> failed and started to flood the error console as soon as the first browser window got closed</li>
+<li><a href="More-Buttons#page2image-button">Page2Jpeg Button</a> placed copies of the big image files into the download manager database. See <a href="https://www.mozdev.org/bugs/show_bug.cgi?id=19454">Bug 19454</a>.</li>
+<li><a href="More-Buttons#referer-spoof-menulist">Referer Spoof Menulist</a> failed and started to flood the error console as soon as the first browser window got closed</li>
 </ul>
   
   <div class="newsfoot">2008-07-03 - Manuel Reimer</div>
@@ -904,7 +904,7 @@ I've uploaded bugfix releases of two buttons:
   <h3 id="nARCHIVE5"><b>Referer Spoof Menulist should work now</b></h3>
   
 <p>
-<a href="buttons.html#refererspoof">Referer Spoof Menulist 2.0</a> is online for a pretty long time now. It also has been downloaded several hundred times. The interesting about it: It couldn't work in PrefBar &lt; 4.1.1. There has been a bug in PrefBar that breaks initifunctions in extlists (<a href="https://www.mozdev.org/bugs/show_bug.cgi?id=19216">Bug 19216</a>). I myself had an older version running which doesn't use initfunctions and so I first got told about this bug via mail some weeks ago. So what did all the other people do? I'm always happy if someone gives feedback!
+<a href="More-Buttons#referer-spoof-menulist">Referer Spoof Menulist 2.0</a> is online for a pretty long time now. It also has been downloaded several hundred times. The interesting about it: It couldn't work in PrefBar &lt; 4.1.1. There has been a bug in PrefBar that breaks initifunctions in extlists (<a href="https://www.mozdev.org/bugs/show_bug.cgi?id=19216">Bug 19216</a>). I myself had an older version running which doesn't use initfunctions and so I first got told about this bug via mail some weeks ago. So what did all the other people do? I'm always happy if someone gives feedback!
 </p>
   
   <div class="newsfoot">2008-06-15 - Manuel Reimer</div>
@@ -979,7 +979,7 @@ Sorry for the mistake.
 This most probably is the last update before publishing PrefBar 4.1 final. I've added an update notifier into this version, which will tell you if there is a new update (after 4.1) available and fixed some minor bugs.
 </p>
 <p>
-I've also uploaded a new button to the <a href="buttons.html">More Buttons</a> page. The "Server Info" button will fetch some information about the server, hosting your currently viewed page, like the installed server software, operating system, database, ...
+I've also uploaded a new button to the <a href="More-Buttons">More Buttons</a> page. The "Server Info" button will fetch some information about the server, hosting your currently viewed page, like the installed server software, operating system, database, ...
 </p>
   
   <div class="newsfoot">2008-04-13 - Manuel Reimer</div>
@@ -1006,7 +1006,7 @@ I've uploaded a first beta of the upcoming PrefBar 4.1. It would be nice if as m
   <h3 id="nARCHIVE14"><b>Updated Referer Spoof Menulist and Text URL button</b></h3>
   
 <p>
-Two buttons on the <a href="buttons.html">More Buttons</a> page have been updated:
+Two buttons on the <a href="More-Buttons">More Buttons</a> page have been updated:
 </p>
 <p>
 <i>Referer Spoof Menulist</i><br/>
@@ -1023,7 +1023,7 @@ In some situations, the selected URL hasn't been detected. This has been fixed i
   <h3 id="nARCHIVE15"><b>New buttons: Page2Jpeg and UnPopup</b></h3>
   
 <p>
-I've uploaded two new buttons for you, to import into PrefBar. The first will save the currently viewed page to an image file and the second turns popup windows back into real browser windows. Visit the <a href="buttons.html">More Buttons</a> page for more info.
+I've uploaded two new buttons for you, to import into PrefBar. The first will save the currently viewed page to an image file and the second turns popup windows back into real browser windows. Visit the <a href="More-Buttons">More Buttons</a> page for more info.
 </p>
   
   <div class="newsfoot">2008-02-15 - Manuel Reimer</div>
@@ -1035,7 +1035,7 @@ I've uploaded two new buttons for you, to import into PrefBar. The first will sa
 The new PrefBar (Version 4.0) is finished now.
 </p>
 <p>
-Now it's possible to import buttons with just one click! Just visit the <a href="buttons.html">More buttons</a> site and click "Import" for those buttons, you like to have. And, of course, send me the buttons, you created on your own, so I'm able to add them to this page!
+Now it's possible to import buttons with just one click! Just visit the <a href="More-Buttons">More buttons</a> site and click "Import" for those buttons, you like to have. And, of course, send me the buttons, you created on your own, so I'm able to add them to this page!
 </p>
 <p>
 A second big feature are the submenus, which allow to group buttons and so to save space on your PrefBar.
@@ -1044,7 +1044,7 @@ A second big feature are the submenus, which allow to group buttons and so to sa
 For a list of all features: Have a look at the <a href="help/newstuff.html#v4.0">Changelog</a>
 </p>
 <p>
-You'll also find some new buttons for download. Just <a href="buttons.html">have a look</a> on your own, to decide if something is useful for you.
+You'll also find some new buttons for download. Just <a href="More-Buttons">have a look</a> on your own, to decide if something is useful for you.
 </p>
   
   <div class="newsfoot">2007-07-10 - Manuel Reimer</div>
@@ -1056,7 +1056,7 @@ You'll also find some new buttons for download. Just <a href="buttons.html">have
 And finally its done... This is just a bugfix release, which fixes several smaller bugs and this silly "Hotkey disable" bug, which made the browser unusable, if the "F8" hotkey is disabled. You'll find the new version on the <a href="installation.html">installation page</a>.
 </p>
 <p>
-I've also uploaded some more buttons. David E. Ross was so kind to send me all his buttons and I've uploaded some of my buttons, too. Have a look at the <a href="buttons.html">More buttons</a> site!
+I've also uploaded some more buttons. David E. Ross was so kind to send me all his buttons and I've uploaded some of my buttons, too. Have a look at the <a href="More-Buttons">More buttons</a> site!
 </p>
   
   <div class="newsfoot">2007-07-10 - Manuel Reimer</div>
@@ -1068,7 +1068,7 @@ I've also uploaded some more buttons. David E. Ross was so kind to send me all h
 I've published a beta version for PrefBar 3.4.1. This version will fix some smaller bugs in 3.4, like the disabling of the "hide/unhide" hotkey, which may cause the browser to be unusable.
 </p>
 <p>
-I also want to introduce a new site: <a href="buttons.html">More buttons</a>.
+I also want to introduce a new site: <a href="More-Buttons">More buttons</a>.
 </p>
 <p>
 I'll add buttons there, I currently don't want to add to PrefBar by default. The first button, you'll find there, is a button, which allows to modify the Referer, sent to websites.

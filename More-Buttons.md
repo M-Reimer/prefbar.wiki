@@ -2,6 +2,8 @@ On this page, you'll find some buttons, which are not part of PrefBar.
 
 This list is only kept as an archive. PrefBar's functionality has been replaced by a [list of PrefBar replacement Addons](https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/).
 
+The download counts are archived numbers and represent number of downloads from where the button was initially uploaded until April 2025.
+
 
 ##  GFX Xrender checkbox
 Version 1.0<br/>
