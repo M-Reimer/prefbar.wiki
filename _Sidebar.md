@@ -8,11 +8,11 @@
 * [[How-to-Highlight-a-checkbox-in-red,-if-it's-checked]]
 * [[How-to-use-icons-instead-of-text-labels-on-PrefBar-buttons]]
 
-##  PrefBar Help
-[[Introduction]]
-[[Using-the-PrefBar]]
-[[What-Is-New]]
-[[Button-List]]
-[[PrefBar-FAQ]]
-[[Credits]]
-[[Help,-Feedback]]
+### PrefBar Help
+* [[Introduction]]
+* [[Using-the-PrefBar]]
+* [[What-Is-New]]
+* [[Button-List]]
+* [[PrefBar-FAQ]]
+* [[Credits]]
+* [[Help,-Feedback]]
