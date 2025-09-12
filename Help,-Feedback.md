@@ -47,7 +47,7 @@
 
  <h2 id="myaddress">EMail</h2>
  <p>
-  For other questions or feedback feel free to contact Manuel Reimer via EMail: <a href="mailto:manuel.reimer@gmx.de">manuel.reimer@gmx.de</a>
+  For other questions or feedback feel free to contact Manuel Reimer via EMail: 
  </p>
 
 </div>
