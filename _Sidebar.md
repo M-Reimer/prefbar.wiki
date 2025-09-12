@@ -17,6 +17,15 @@
 * [[Credits]]
 * [[Help,-Feedback]]
 
+### PrefBar Hilfe
+* [[Einführung]]
+* [[PrefBar-benutzen]]
+* [[Was-ist-neu]]
+* [[Button-Liste]]
+* [[PrefBar-FAQ-(DE)]]
+* [[Credits-(DE)]]
+* [[Hilfe,-Feedback]]
+
 ### PrefBar ヘルプ
 * [[はじめに]]
 * [[PrefBar-の使い方]]
