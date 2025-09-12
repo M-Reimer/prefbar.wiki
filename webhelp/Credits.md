@@ -36,10 +36,10 @@
   Inital developer: <b>Aaron Andersen</b>
  </p>
  <p>
-  <b>Manuel Reimer</b>: Project Owner <a href="mailto:manuel.reimer@gmx.de">[mail]</a>
+  <b>Manuel Reimer</b>: Project Owner 
  </p>
  <p>
-  <b>Norah Marinkovic</b>: Japanese translation <a href="mailto:norahmarinkovic@gmail.com">[mail]</a><a href="http://norahmodel.exblog.jp/">[homepage]</a>
+  <b>Norah Marinkovic</b>: Japanese translation <a href="http://norahmodel.exblog.jp/">[homepage]</a>
  </p>
 
  <h2>Special Thanks To</h2>
