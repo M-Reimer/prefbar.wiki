@@ -335,7 +335,7 @@
  </div>
  <p>
   Leert die History der URLs, die in die Adressleiste eigegeben wurden.<br/>
-  <span style="color: red;">Dieser Button funktioniert nicht mehr mit Firefox 3.0 oder höher, da dort die Lesezeichen und die reguläre History zum Füllen des Dropdown-Menüs in der Adresszeile genutzt werden. Sie können den Button &quot;&clearhist.label;&quot; als Ersatz verwenden.</span>
+  <span style="color: red;">Dieser Button funktioniert nicht mehr mit Firefox 3.0 oder höher, da dort die Lesezeichen und die reguläre History zum Füllen des Dropdown-Menüs in der Adresszeile genutzt werden. Sie können den Button &quot;History leeren&quot; als Ersatz verwenden.</span>
  </p>
 
  <h2 id="clearcookies">Cookies leeren</h2>
