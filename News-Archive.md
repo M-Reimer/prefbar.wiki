@@ -1153,7 +1153,7 @@ Minor redesign of page. Now the news section is much bigger and so I'm able to w
 I've also released PrefBar 3.3.3. Sorry for the mistake, but I just missed to update the version numbers in 3.3.2. If you already have installed PrefBar 3.3.2, then there is no reason to install 3.3.3 if you don't need the correct version numbers in the installer or extension manager. I'll now create a checklist for future releases in hope I'll not miss something again.
 </p>
 <p>
-The new version is, as always, available on the <a href="installation.html">installation page</a>
+The new version is, as always, available on the <a href="../">installation page</a>
 </p>
 
   <div class="newsfoot">2006-11-02 - Manuel Reimer</div>
