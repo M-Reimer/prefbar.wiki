@@ -144,7 +144,7 @@ enabled all the time and if you need to disable colors once in a while,
 it is directly availble.
 </p>
 <p>
-I've also published a page with my <a href="https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/">current migration planning</a>. Please tell me if you still use some of the buttons, either via <a href="http://prefbar.tuxfamily.org/help/feedback.html">mail</a> or on the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">mozillazine forum thread</a>!
+I've also published a page with my <a href="https://addons.mozilla.org/firefox/collections/manuel-reimer/prefbar/">current migration planning</a>. Please tell me if you still use some of the buttons, either via mail or on the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">mozillazine forum thread</a>!
  Please also tell me if you did own buttons and want me to port them to 
 WebExtensions. Otherwise it would be your job to do this until Firefox 
 57 is out!
@@ -203,7 +203,7 @@ I consider this as the official replacement of the mentioned button. The TXTURL 
   <h3 id="n2016-08-01"><b>Update about successor of PrefBar</b></h3>
   
 <p>
-I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">forum thread</a> or send me <a href="http://prefbar.tuxfamily.org/help/feedback.html#myaddress">mails</a>.
+I already got some feedback from PrefBar users about how they use PrefBar. Please keep discussing in the <a href="https://forums.mozillazine.org/viewtopic.php?f=48&t=2791817&start=9999">forum thread</a> or send me mails.
 </p>
 <p>
 In my first post about the possible future situation, I may have underestimated the API situation (status of the future WebExtensions API) a bit. As Mozilla is already asking developers to use the new API for new Addons, I thought it would be more feature-complete, but in fact I think they are doing this to get feedback about which features are missing by developers.  To be honest, I don't have time for that. I'll start with the new API as soon as it is at least 80% feature-complete. So far it seems like it may take pretty much time until I even can do first trys with it.
@@ -390,7 +390,7 @@ I've also replaced all occurrences of "Preferences Toolbar" with just "PrefBar".
 This new PrefBar version fixes a problem with the plugin toggle checkboxes on Firefox 23. The plugin toggles now work again and with Firefox 23 and above you may change how the plugin toggles work with the new preference "preferences.plugintoggle.mode".
 </p>
 <p>
-For more informations on this new preference, and what it does, please have a look at the <a href="http://prefbar.tuxfamily.org/help/use.html#preferences.plugintoggle.mode">help system</a>.
+For more informations on this new preference, and what it does, please have a look at the <a href="Using-the-PrefBar#extensionsprefbarplugintogglemode">help system</a>.
 </p>
 <p>
 <a href="http://forums.mozillazine.org/viewtopic.php?f=48&amp;t=2744279">Comments</a>
@@ -1126,7 +1126,7 @@ In SeaMonkey the hotkeys are updated immediately if you change them. On Firefox 
 I've uploaded a beta of <a href="../">PrefBar 3.4</a> today. This is only for testers!!! You aren't able to go back to PrefBar 3.3.4 as soon as 3.4 is installed, as PrefBar 3.4 will convert your button database to a new format! Create a test profile to use this beta version!
 </p>
 <p>
-I also want to inform all PrefBar users, that PrefBar 3.4 will be the first PrefBar, where <b>Mozilla Suite is <a href="mozillasupportends.html">not longer supported</a></b>!
+I also want to inform all PrefBar users, that PrefBar 3.4 will be the first PrefBar, where <b>Mozilla Suite is not longer supported</b>!
 </p>
 <p>
 <small style="color:#a9a9a9;">edit 2007-05-09: moved information about Mozilla suite to separate page</small>
