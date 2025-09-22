@@ -707,7 +707,7 @@ The biggest change is, that I've dropped SeaMonkey 1.x support. This allowed to 
 For a full list of changes, please have a look at the <a href="What-Is-New#v5.0">changelog</a>
   </p>
   <p>
-Would be nice to get some feedback about what you think about the new features. If you still find bugs in this version, please file a bug or send a short bug report. Contact address: <a href="mailto:manuel.reimer@gmx.de">manuel.reimer@gmx.de</a>
+Would be nice to get some feedback about what you think about the new features. If you still find bugs in this version, please file a bug or send a short bug report.
   </p>
   
   <div class="newsfoot">2010-01-28 - Manuel Reimer</div>
@@ -761,7 +761,7 @@ The most important change is, that I've separated PrefBar in a customizable tool
 Another bigger change is the redesign of the PrefBar preference system, you use to edit the toolbar. In Firefox, it now has a more "Firefox like" design.
   </p>
   <p>
-Please only use this alpha release on non-productive environments and please send me feedback about what you think about this release and about any bug you find. You may do this via Mail (manuel.reimer@gmx.de) or (even better) using our <a href="http://prefbar.tuxfamily.org/newsgroup.html">Newsgroup</a>
+Please only use this alpha release on non-productive environments and please send me feedback about what you think about this release and about any bug you find. You may do this via Mail or (even better) using our <a href="../">Newsgroup</a>
   </p>
   
   <div class="newsfoot">2010-01-02 - Manuel Reimer</div>
