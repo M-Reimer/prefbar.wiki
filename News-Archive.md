@@ -271,7 +271,7 @@ I'll keep updating PrefBar as long as possible and as long as XUL addons are pos
   <h3 id="n2016-08-28"><b>PrefBar 7.1 is on its way</b></h3>
   
 <p>
-PrefBar version 7.1 is waiting for review. This version should fix some of the latest bugs with current browsers. It also removes some obsolte stuff. Please have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v7.1">Changelog</a> for detailled information.
+PrefBar version 7.1 is waiting for review. This version should fix some of the latest bugs with current browsers. It also removes some obsolte stuff. Please have a look at the <a href="What-Is-New#v7.1">Changelog</a> for detailled information.
 </p>
   
   <div class="newsfoot">2016-08-28 - Manuel Reimer</div>
@@ -330,7 +330,7 @@ You may download the release candidate from here: <a href="https://github.com/M-
   <h3 id="n2014-09-28"><b>PrefBar 6.5 released</b></h3>
   
 <p>
-A new release will be available, soon. This release contains the fix, required to clear the cache on Firefox 32 and a few smaller interface changes. For a full list of changes have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v6.5">changelog</a>.
+A new release will be available, soon. This release contains the fix, required to clear the cache on Firefox 32 and a few smaller interface changes. For a full list of changes have a look at the <a href="What-Is-New#v6.5">changelog</a>.
 </p>
 <p>
 <a href="http://forums.mozillazine.org/viewtopic.php?p=13792685#p13792685">Comments</a>
@@ -444,7 +444,7 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2012-03-18"><b>PrefBar 6.1 waiting for review...</b></h3>
   
   <p>
-  PrefBar 6.1 currently is waiting for review on addons.mozilla.org. The biggest new feature is the built-in Japanese translation. Thank you to Norah Marinkovic for translating PrefBar to Japanese! There are a few smaller changes, too. For a full list, please have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v6.1">Changelog</a>.
+  PrefBar 6.1 currently is waiting for review on addons.mozilla.org. The biggest new feature is the built-in Japanese translation. Thank you to Norah Marinkovic for translating PrefBar to Japanese! There are a few smaller changes, too. For a full list, please have a look at the <a href="What-Is-New#v6.1">Changelog</a>.
   </p>
   
   <div class="newsfoot">2012-03-18 - Manuel Reimer</div>
@@ -552,7 +552,7 @@ While doing so, I fixed and improved some of the buttons:
   Most important changes: Support for SeaMonkey 2.2 and higher and complete port away from RDF as datasource format. Mozilla also started to reduce their usage of RDF in Firefox, so this format has no future. In the past, RDF caused more workarounds than it actually did what it should, so this change also improves code quality a lot.
   </p>
   <p>
-  Full changelog, as always, in the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v6.0">online help system</a>.
+  Full changelog, as always, in the <a href="What-Is-New#v6.0">online help system</a>.
   </p>
   
   <div class="newsfoot">2011-07-08 - Manuel Reimer</div>
@@ -618,7 +618,7 @@ While doing so, I fixed and improved some of the buttons:
   <h3 id="n2010-07-23"><b>PrefBar 5.1.1 available</b></h3>
   
   <p>
-I have uploaded PrefBar 5.1.1 to addons.mozilla.org, which will be available for download in a few days. This is primary a bugfix release. For a detailed list of changes, please have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v5.1.1">changelog</a>.
+I have uploaded PrefBar 5.1.1 to addons.mozilla.org, which will be available for download in a few days. This is primary a bugfix release. For a detailed list of changes, please have a look at the <a href="What-Is-New#v5.1.1">changelog</a>.
   </p>
   
   <div class="newsfoot">2010-07-23 - Manuel Reimer</div>
@@ -657,7 +657,7 @@ Some of the new features, added with PrefBar 5.1, are:
 </li>
   </ul>
   <p>
-The new release also contains many bug fixes. For a full list of changes, have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v5.1">changelog</a>
+The new release also contains many bug fixes. For a full list of changes, have a look at the <a href="What-Is-New#v5.1">changelog</a>
   </p>
   
   <div class="newsfoot">2010-06-04 - Manuel Reimer</div>
@@ -704,7 +704,7 @@ The biggest change is, that I've dropped SeaMonkey 1.x support. This allowed to 
 </li>
   </ul>
   <p>
-For a full list of changes, please have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v5.0">changelog</a>
+For a full list of changes, please have a look at the <a href="What-Is-New#v5.0">changelog</a>
   </p>
   <p>
 Would be nice to get some feedback about what you think about the new features. If you still find bugs in this version, please file a bug or send a short bug report. Contact address: <a href="mailto:manuel.reimer@gmx.de">manuel.reimer@gmx.de</a>
@@ -785,7 +785,7 @@ If anything works well, this release has been notified to you by the Addon manag
 This release is just a bugfix release, mostly for fixing several SeaMonkey 2.x related bugs. I've also enabled "automatic update" using the built-in addon-manager for this release, based on the file management mechanism, provided by mozdev.org. I didn't try it, but hopefully the next release will be notified to you by SeaMonkey/Firefox.
   </p>
   <p>
-For a complete list of all bugs, fixed in this release, please have a look at the <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v4.3.1">Changelog</a>
+For a complete list of all bugs, fixed in this release, please have a look at the <a href="What-Is-New#v4.3.1">Changelog</a>
   </p>
   
   <div class="newsfoot">2009-12-09 - Manuel Reimer</div>
@@ -795,7 +795,7 @@ For a complete list of all bugs, fixed in this release, please have a look at th
   
   <p>
 PrefBar 4.3 is available, now. The biggest change in this release is the cleaned up configuration dialog. Based on the idea "less is more", I dropped all the buttons between the lists and placed them to a context menu. Drag&amp;drop now is the only way to move the items around. Deleting items is done via context menu or via "Del" key and editing is done via doubleclick or via context menu, again.<br/>
-You may have a look at the  <a href="http://prefbar.tuxfamily.org/help/newstuff.html#v4.3">Changelog</a> for a more detailled list of changes.
+You may have a look at the  <a href="What-Is-New#v4.3">Changelog</a> for a more detailled list of changes.
   </p>
   <p>
 Another big change is, that PrefBar now officially works on <b>SeaMonkey 2.0</b>. It worked in the past, too, and a few people already used it there, but now I'm officially supporting SM 2.0, while I'll now start to fade out SeaMonkey 1.x support.
@@ -826,7 +826,7 @@ PrefBar 4.2 is available, now. Most important changes:
 <li>PrefBar 4.2 works with Firefox 3.5</li>
   </ul>
   <p>
-You may have a look at the  <a href="help/newstuff.html#v4.2">Changelog</a> for more info.
+You may have a look at the  <a href="What-Is-New#v4.2">Changelog</a> for more info.
   </p>
   
   <div class="newsfoot">2009-06-30 - Manuel Reimer</div>
@@ -876,7 +876,7 @@ A new button file to validate your pages is available <a href="More-Buttons#vali
   <h3 id="nARCHIVE3"><b>Uploaded PrefBar 4.1.2, updated button "Font Reset Button"</b></h3>
   
 <p>
-I've uploaded a new PrefBar release which primarly fixes bugs with Firefox 3.0, like the non-working Font resize buttons and the corrupted PrefBar menu after customizing toolbars. It also fixes a bug which causes PrefBar to be corrupted if collapsed using the "grippy" on the left side of the toolbar, in SeaMonkey. You may have a look at the  <a href="help/newstuff.html#v4.1.2">Changelog</a> for more info.
+I've uploaded a new PrefBar release which primarly fixes bugs with Firefox 3.0, like the non-working Font resize buttons and the corrupted PrefBar menu after customizing toolbars. It also fixes a bug which causes PrefBar to be corrupted if collapsed using the "grippy" on the left side of the toolbar, in SeaMonkey. You may have a look at the  <a href="What-Is-New#v4.1.2">Changelog</a> for more info.
 </p>
 <p>
 If you don't use Firefox 3.0 or don't use grippies in SeaMonkey, then you most probably don't need this update!
@@ -913,7 +913,7 @@ I've uploaded bugfix releases of two buttons:
   <h3 id="nARCHIVE6"><b>PrefBar 4.1.1 published</b></h3>
   
 <p>
-PrefBar 4.1.1 now is online. It contains a security fix for SeaMonkey 1.x users, has a new checkbox under "options" to optional disable the update check and should work well with the upcoming Firefox 3.0. For more information have a look at the <a href="help/newstuff.html#v4.1.1">Changelog</a>. The installation link can be found on the <a href="../">Installation page</a>
+PrefBar 4.1.1 now is online. It contains a security fix for SeaMonkey 1.x users, has a new checkbox under "options" to optional disable the update check and should work well with the upcoming Firefox 3.0. For more information have a look at the <a href="What-Is-New#v4.1.1">Changelog</a>. The installation link can be found on the <a href="../">Installation page</a>
 </p>
   
   <div class="newsfoot">2008-06-15 - Manuel Reimer</div>
@@ -1041,7 +1041,7 @@ Now it's possible to import buttons with just one click! Just visit the <a href=
 A second big feature are the submenus, which allow to group buttons and so to save space on your PrefBar.
 </p>
 <p>
-For a list of all features: Have a look at the <a href="help/newstuff.html#v4.0">Changelog</a>
+For a list of all features: Have a look at the <a href="What-Is-New#v4.0">Changelog</a>
 </p>
 <p>
 You'll also find some new buttons for download. Just <a href="More-Buttons">have a look</a> on your own, to decide if something is useful for you.
@@ -1087,7 +1087,7 @@ Finally, PrefBar 3.4 seems to be ready. Most of the bugs in bugzilla are fixed n
   <li> <b>Tab dependent checkboxes</b>, which makes it possible to toggle Javascript, Images and Plugins for the currently displayed tab/window</li>
 </ul>
 <p>
-All the smaller changes are listed <a href="help/newstuff.html">here</a>.
+All the smaller changes are listed <a href="What-Is-New">here</a>.
 </p>
 <p>
 The new version is, as always, available on the <a href="../">installation page</a>
