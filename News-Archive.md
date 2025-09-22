@@ -913,7 +913,7 @@ I've uploaded bugfix releases of two buttons:
   <h3 id="nARCHIVE6"><b>PrefBar 4.1.1 published</b></h3>
   
 <p>
-PrefBar 4.1.1 now is online. It contains a security fix for SeaMonkey 1.x users, has a new checkbox under "options" to optional disable the update check and should work well with the upcoming Firefox 3.0. For more information have a look at the <a href="help/newstuff.html#v4.1.1">Changelog</a>. The installation link can be found on the <a href="installation.html">Installation page</a>
+PrefBar 4.1.1 now is online. It contains a security fix for SeaMonkey 1.x users, has a new checkbox under "options" to optional disable the update check and should work well with the upcoming Firefox 3.0. For more information have a look at the <a href="help/newstuff.html#v4.1.1">Changelog</a>. The installation link can be found on the <a href="../">Installation page</a>
 </p>
   
   <div class="newsfoot">2008-06-15 - Manuel Reimer</div>
@@ -923,7 +923,7 @@ PrefBar 4.1.1 now is online. It contains a security fix for SeaMonkey 1.x users,
   
 <p>
 Just another release candidate in hope some testers help to find missing bugs to be able to fix before 4.1.1 gets released. Thanks for any help!<br/>
-Download/Install: <a href="installation.html#experimental">PrefBar 4.1.1 RC 2</a>
+Download/Install: <a href="../">PrefBar 4.1.1 RC 2</a>
 </p>
   
   <div class="newsfoot">2008-06-02 - Manuel Reimer</div>
@@ -932,7 +932,7 @@ Download/Install: <a href="installation.html#experimental">PrefBar 4.1.1 RC 2</a
   <h3 id="nARCHIVE8"><b>PrefBar 4.1.1 RC 1 ready for you to test</b></h3>
   
 <p>
-It would be nice if as much people as possible could give <a href="installation.html#experimental">PrefBar 4.1.1 RC 1</a> a try. This one fixes some bugs that got reported after PrefBar 4.1. Most of those are issues with Firefox 3.0 and as there is already a RC1 of Firefox 3.0, I think it's time to get a release which works well there.
+It would be nice if as much people as possible could give <a href="../">PrefBar 4.1.1 RC 1</a> a try. This one fixes some bugs that got reported after PrefBar 4.1. Most of those are issues with Firefox 3.0 and as there is already a RC1 of Firefox 3.0, I think it's time to get a release which works well there.
 </p>
 <p>
 Please test <b>NOW</b>. If you report your bugs after 4.1.1 is out, then it's too late to fix them!
@@ -952,7 +952,7 @@ PrefBar 4.1 RC1 is online for several weeks now and I didn't get more bug report
 <li>PrefBar 4.1 contains a simple update notifier which will tell you about future PrefBar updates and asks you if you like to visit the PrefBar homepage</li>
   </ul>
 <p>
-  <a href="installation.html">Download here</a>
+  <a href="../">Download here</a>
 </p>
   
   <div class="newsfoot">2008-05-04 - Manuel Reimer</div>
@@ -997,7 +997,7 @@ Just another Beta of 4.1 with some smaller bugs fixed. Available as always on th
   <h3 id="nARCHIVE13"><b>Uploaded PrefBar 4.1 Beta</b></h3>
   
 <p>
-I've uploaded a first beta of the upcoming PrefBar 4.1. It would be nice if as much people as possible could give this version a try and file any bug they find, so I'm able to fix them before publishing PrefBar 4.1 in a few days. The new version may be downloaded <a href="installation.html#experimental">here</a>.
+I've uploaded a first beta of the upcoming PrefBar 4.1. It would be nice if as much people as possible could give this version a try and file any bug they find, so I'm able to fix them before publishing PrefBar 4.1 in a few days. The new version may be downloaded <a href="../">here</a>.
 </p>
   
   <div class="newsfoot">2008-03-24 - Manuel Reimer</div>
@@ -1053,7 +1053,7 @@ You'll also find some new buttons for download. Just <a href="More-Buttons">have
   <h3 id="nARCHIVE17"><b>PrefBar 3.4.1 now published, some new buttons uploaded</b></h3>
   
 <p>
-And finally its done... This is just a bugfix release, which fixes several smaller bugs and this silly "Hotkey disable" bug, which made the browser unusable, if the "F8" hotkey is disabled. You'll find the new version on the <a href="installation.html">installation page</a>.
+And finally its done... This is just a bugfix release, which fixes several smaller bugs and this silly "Hotkey disable" bug, which made the browser unusable, if the "F8" hotkey is disabled. You'll find the new version on the <a href="../">installation page</a>.
 </p>
 <p>
 I've also uploaded some more buttons. David E. Ross was so kind to send me all his buttons and I've uploaded some of my buttons, too. Have a look at the <a href="More-Buttons">More buttons</a> site!
@@ -1090,7 +1090,7 @@ Finally, PrefBar 3.4 seems to be ready. Most of the bugs in bugzilla are fixed n
 All the smaller changes are listed <a href="help/newstuff.html">here</a>.
 </p>
 <p>
-The new version is, as always, available on the <a href="installation.html">installation page</a>
+The new version is, as always, available on the <a href="../">installation page</a>
 </p>
   
   <div class="newsfoot">2007-05-14 - Manuel Reimer</div>
@@ -1108,7 +1108,7 @@ I've uploaded the release candidate for PrefBar 3.4 now. If noone finds major bu
   <h3 id="nARCHIVE21"><b>PrefBar 3.4 beta 2 uploaded</b></h3>
   
 <p>
-I've uploaded a second beta of <a href="installation.html#experimental">PrefBar 3.4</a> today.
+I've uploaded a second beta of <a href="../">PrefBar 3.4</a> today.
 </p>
 <p>
 I hope there will be some testers, who may help me with testing the new features. This new beta has <b>hotkey</b> support. You may define hotkeys for Buttons and Links and use them inside your browser window.
@@ -1123,7 +1123,7 @@ In SeaMonkey the hotkeys are updated immediately if you change them. On Firefox 
   <h3 id="nARCHIVE22"><b>PrefBar 3.4 beta uploaded</b></h3>
   
 <p>
-I've uploaded a beta of <a href="installation.html#experimental">PrefBar 3.4</a> today. This is only for testers!!! You aren't able to go back to PrefBar 3.3.4 as soon as 3.4 is installed, as PrefBar 3.4 will convert your button database to a new format! Create a test profile to use this beta version!
+I've uploaded a beta of <a href="../">PrefBar 3.4</a> today. This is only for testers!!! You aren't able to go back to PrefBar 3.3.4 as soon as 3.4 is installed, as PrefBar 3.4 will convert your button database to a new format! Create a test profile to use this beta version!
 </p>
 <p>
 I also want to inform all PrefBar users, that PrefBar 3.4 will be the first PrefBar, where <b>Mozilla Suite is <a href="mozillasupportends.html">not longer supported</a></b>!
