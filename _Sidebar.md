@@ -1,4 +1,4 @@
-* [Archive of the newsfeed](News Archive)
+* [Archive of the newsfeed](News-Archive)
 * [[More Buttons]]
 * [[Screenshots]]
 
@@ -11,7 +11,7 @@
 ### PrefBar Help
 * [[Introduction]]
 * [[Using the PrefBar]]
-* [What's New](What Is New)
+* [What's New](What-Is-New)
 * [[Button List]]
 * [[PrefBar FAQ]]
 * [[Credits]]
